@@ -2,17 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GeQ1an/Rules, https://github.com/LM-Firefly/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/zqzess/rule_for_quantumultX
-# UPDATED: 2026-11-10 20:39:36
-# DOMAIN: 116
-# DOMAIN-SUFFIX: 1354
-# DOMAIN-KEYWORD: 32
+# UPDATED: 2026-11-26 22:52:12
+# DOMAIN: 114
+# DOMAIN-SUFFIX: 1341
+# DOMAIN-KEYWORD: 31
 # DOMAIN-WILDCARD: 10
 # IP-CIDR: 1102
 # IP-CIDR6: 201
 # PROCESS-NAME: 3
 # USER-AGENT: 69
 # URL-REGEX: 1
-# TOTAL: 2888
+# TOTAL: 2872
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -31,7 +31,6 @@ DOMAIN,as-hls-uk-live.akamaized.net
 DOMAIN,atv-ps.amazon.com
 DOMAIN,avodmp4s3ww-a.akamaihd.net
 DOMAIN,bahamut.akamaized.net
-DOMAIN,bard.google.com
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,bcbolthboa-a.akamaihd.net
 DOMAIN,cdn.registerdisney.go.com
@@ -72,7 +71,6 @@ DOMAIN,execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,f1prodlive.akamaized.net
 DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
-DOMAIN,gemini.google.com
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,h-dazn.online-metrix.net
@@ -151,7 +149,6 @@ DOMAIN-KEYWORD,netflixdnstest
 DOMAIN-KEYWORD,nivod
 DOMAIN-KEYWORD,nowtv100
 DOMAIN-KEYWORD,olevod
-DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,rthklive
 DOMAIN-KEYWORD,spotify
 DOMAIN-KEYWORD,spotify.com
@@ -227,7 +224,6 @@ DOMAIN-SUFFIX,atv-ps-fe.amazon.co.jp
 DOMAIN-SUFFIX,atv-ps-fe.amazon.com
 DOMAIN-SUFFIX,atv-ps.amazon.com
 DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
-DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,babble.com
 DOMAIN-SUFFIX,babyzone.com
@@ -305,13 +301,11 @@ DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
 DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,channel4.com
 DOMAIN-SUFFIX,channel5.com
-DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chocotv.com.tw
 DOMAIN-SUFFIX,cinemax.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,cnbc.com
 DOMAIN-SUFFIX,cnbcfm.com
@@ -518,7 +512,6 @@ DOMAIN-SUFFIX,espn.net
 DOMAIN-SUFFIX,espncdn.com
 DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net
 DOMAIN-SUFFIX,espnqa.com
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,exhentai.org
@@ -527,7 +520,6 @@ DOMAIN-SUFFIX,f1esports.com
 DOMAIN-SUFFIX,f1manager.com
 DOMAIN-SUFFIX,f1play.com
 DOMAIN-SUFFIX,fast.com
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,findyourlimits.com
 DOMAIN-SUFFIX,firebaseio.com
@@ -831,7 +823,6 @@ DOMAIN-SUFFIX,huluusa.com
 DOMAIN-SUFFIX,i-cable.com
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,ibyteimg.com
-DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,iflix-images.akamaized.net
 DOMAIN-SUFFIX,iflix.com
 DOMAIN-SUFFIX,imkan.tv
@@ -840,7 +831,6 @@ DOMAIN-SUFFIX,indaznlab.com
 DOMAIN-SUFFIX,insidevoa.com
 DOMAIN-SUFFIX,inter.iqiyi.com
 DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,intl-rcd.iqiyi.com
 DOMAIN-SUFFIX,intl-subscription.iqiyi.com
 DOMAIN-SUFFIX,intl.iqiyi.com
@@ -1041,8 +1031,6 @@ DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,nytimg.com
 DOMAIN-SUFFIX,nytlog.com
 DOMAIN-SUFFIX,nytstyle.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,ocnttv.com
 DOMAIN-SUFFIX,olehd.com
 DOMAIN-SUFFIX,olelive.com
@@ -1052,8 +1040,6 @@ DOMAIN-SUFFIX,olevod.tv
 DOMAIN-SUFFIX,olevodtv.com
 DOMAIN-SUFFIX,onboarding.indazn.com
 DOMAIN-SUFFIX,onetrust.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,originalhulu.com
 DOMAIN-SUFFIX,orlandohurricane.com
 DOMAIN-SUFFIX,overcast.fm
@@ -1158,7 +1144,6 @@ DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,soccermatchpass.com
 DOMAIN-SUFFIX,socdm.com
-DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,sorcerersarena.com
 DOMAIN-SUFFIX,soundcloud.app.goo.gl
 DOMAIN-SUFFIX,soundcloud.com
@@ -1190,7 +1175,6 @@ DOMAIN-SUFFIX,static-qobuz.com
 DOMAIN-SUFFIX,staticasiafox.akamaized.net
 DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,streamingdisney.net
-DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,syfy.com
 DOMAIN-SUFFIX,teenchoice.com
 DOMAIN-SUFFIX,telemundo.com
