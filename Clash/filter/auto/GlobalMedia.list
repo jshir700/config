@@ -2,9 +2,9 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GeQ1an/Rules, https://github.com/LM-Firefly/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/zqzess/rule_for_quantumultX
-# UPDATED: 2026-11-27 21:52:19
+# UPDATED: 2026-11-28 20:59:21
 # DOMAIN: 114
-# DOMAIN-SUFFIX: 1341
+# DOMAIN-SUFFIX: 1342
 # DOMAIN-KEYWORD: 31
 # DOMAIN-WILDCARD: 10
 # IP-CIDR: 1102
@@ -12,7 +12,7 @@
 # PROCESS-NAME: 3
 # USER-AGENT: 69
 # URL-REGEX: 1
-# TOTAL: 2872
+# TOTAL: 2873
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -1146,6 +1146,7 @@ DOMAIN-SUFFIX,soccermatchpass.com
 DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,sorcerersarena.com
 DOMAIN-SUFFIX,soundcloud.app.goo.gl
+DOMAIN-SUFFIX,soundcloud.cloud
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloudmail.com
 DOMAIN-SUFFIX,spaindisney.com
