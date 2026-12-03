@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/Loyalsoldier/clash-rules, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-02 06:38:38
+# UPDATED: 2026-12-03 11:49:05
 # DOMAIN: 828
-# DOMAIN-SUFFIX: 36019
+# DOMAIN-SUFFIX: 36021
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 143
 # IP-CIDR6: 5
 # PROCESS-NAME: 1
 # USER-AGENT: 9
-# TOTAL: 37048
+# TOTAL: 37050
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -33415,6 +33415,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,vica.info
 DOMAIN-SUFFIX,vicarious.ac.uk
 DOMAIN-SUFFIX,victimsofcommunism.org
@@ -36145,6 +36146,7 @@ DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,ycc.ac.uk
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycoastco.ac.uk
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ycuc.ac.uk
