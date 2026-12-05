@@ -159,7 +159,7 @@ geo-update-interval: 24
 dns:
   enable: true # 是否启用，如为 false，则使用系统 DNS 解析
   cache-algorithm: arc # 支持的算法：lru: Least Recently Used, 默认值；arc: Adaptive Replacement Cache
-  prefer-h3: true # DOH 优先使用 http/3
+  prefer-h3: false # DOH 优先使用 http/3
   use-hosts: true # 是否回应配置中的 hosts，默认 true
   use-system-hosts: true # 是否查询系统 hosts，默认 true
   # 配置后面的nameserver、fallback和nameserver-policy向dns服务器的连接过程是否遵守遵守rules规则
