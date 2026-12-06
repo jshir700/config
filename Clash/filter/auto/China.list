@@ -2,17 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GMOogway/shadowrocket-rules, https://github.com/LM-Firefly/Rules, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/GeQ1an/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/Loyalsoldier/clash-rules, https://github.com/gaoyifan/china-operator-ip, https://github.com/dler-io/Rules, https://github.com/zqzess/rule_for_quantumultX, https://github.com/misakaio/chnroutes2
-# UPDATED: 2026-12-05 21:21:23
+# UPDATED: 2026-12-06 21:31:32
 # DOMAIN: 152
 # DOMAIN-SUFFIX: 111722
 # DOMAIN-KEYWORD: 24
 # DOMAIN-REGEX: 8
-# IP-CIDR: 21725
+# IP-CIDR: 21720
 # IP-CIDR6: 79
 # IP-ASN: 1
 # PROCESS-NAME: 5
 # USER-AGENT: 67
-# TOTAL: 133783
+# TOTAL: 133778
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -117230,10 +117230,6 @@ IP-CIDR,117.128.0.0/14,no-resolve
 IP-CIDR,117.132.0.0/15,no-resolve
 IP-CIDR,117.134.0.0/17,no-resolve
 IP-CIDR,117.134.128.0/18,no-resolve
-IP-CIDR,117.134.198.0/23,no-resolve
-IP-CIDR,117.134.203.0/24,no-resolve
-IP-CIDR,117.134.204.0/23,no-resolve
-IP-CIDR,117.134.208.0/23,no-resolve
 IP-CIDR,117.134.212.0/23,no-resolve
 IP-CIDR,117.134.218.0/23,no-resolve
 IP-CIDR,117.134.222.0/23,no-resolve
@@ -118122,9 +118118,6 @@ IP-CIDR,120.133.4.0/23,no-resolve
 IP-CIDR,120.133.48.0/20,no-resolve
 IP-CIDR,120.133.6.0/23,no-resolve
 IP-CIDR,120.133.64.0/21,no-resolve
-IP-CIDR,120.133.65.0/24,no-resolve
-IP-CIDR,120.133.66.0/23,no-resolve
-IP-CIDR,120.133.68.0/22,no-resolve
 IP-CIDR,120.133.72.0/22,no-resolve
 IP-CIDR,120.133.76.0/24,no-resolve
 IP-CIDR,120.133.77.0/24,no-resolve
@@ -121909,7 +121902,9 @@ IP-CIDR,203.144.96.0/24,no-resolve
 IP-CIDR,203.145.0.0/19,no-resolve
 IP-CIDR,203.148.0.0/18,no-resolve
 IP-CIDR,203.148.64.0/20,no-resolve
-IP-CIDR,203.148.74.0/24,no-resolve
+IP-CIDR,203.148.74.0/23,no-resolve
+IP-CIDR,203.148.76.0/23,no-resolve
+IP-CIDR,203.148.78.0/24,no-resolve
 IP-CIDR,203.148.80.0/22,no-resolve
 IP-CIDR,203.148.86.0/23,no-resolve
 IP-CIDR,203.149.92.0/22,no-resolve
