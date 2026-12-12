@@ -2,14 +2,14 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/GMOogway/shadowrocket-rules
-# UPDATED: 2026-12-12 04:53:24
+# UPDATED: 2026-12-13 03:39:53
 # DOMAIN: 802
-# DOMAIN-SUFFIX: 26587
+# DOMAIN-SUFFIX: 26588
 # DOMAIN-KEYWORD: 14
 # DOMAIN-REGEX: 151
 # IP-CIDR: 15
 # USER-AGENT: 1
-# TOTAL: 27570
+# TOTAL: 27571
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -5876,6 +5876,7 @@ DOMAIN-SUFFIX,buycheapbeatsbydreshop.com
 DOMAIN-SUFFIX,buycheapbeatsdreuk.com
 DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net
