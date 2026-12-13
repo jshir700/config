@@ -2,17 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GMOogway/shadowrocket-rules, https://github.com/LM-Firefly/Rules, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/GeQ1an/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/Loyalsoldier/clash-rules, https://github.com/gaoyifan/china-operator-ip, https://github.com/dler-io/Rules, https://github.com/zqzess/rule_for_quantumultX, https://github.com/misakaio/chnroutes2
-# UPDATED: 2026-12-13 03:40:49
+# UPDATED: 2026-12-14 03:05:57
 # DOMAIN: 152
-# DOMAIN-SUFFIX: 111975
+# DOMAIN-SUFFIX: 111976
 # DOMAIN-KEYWORD: 24
 # DOMAIN-REGEX: 8
-# IP-CIDR: 21743
+# IP-CIDR: 21746
 # IP-CIDR6: 79
 # IP-ASN: 1
 # PROCESS-NAME: 5
 # USER-AGENT: 67
-# TOTAL: 134054
+# TOTAL: 134058
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -107301,6 +107301,7 @@ DOMAIN-SUFFIX,z701.com
 DOMAIN-SUFFIX,z7xz.com
 DOMAIN-SUFFIX,z82a3814j5.com
 DOMAIN-SUFFIX,z888.net
+DOMAIN-SUFFIX,z8api.com
 DOMAIN-SUFFIX,z8cqv59kh3ip.com
 DOMAIN-SUFFIX,z8q.cc
 DOMAIN-SUFFIX,z99.biz
@@ -116659,6 +116660,7 @@ IP-CIDR,112.73.0.0/19,no-resolve
 IP-CIDR,112.73.118.0/24,no-resolve
 IP-CIDR,112.73.128.0/17,no-resolve
 IP-CIDR,112.73.64.0/18,no-resolve
+IP-CIDR,112.73.96.0/19,no-resolve
 IP-CIDR,112.74.0.0/15,no-resolve
 IP-CIDR,112.74.0.0/16,no-resolve
 IP-CIDR,112.8.0.0/13,no-resolve
@@ -121727,7 +121729,6 @@ IP-CIDR,202.57.196.0/22,no-resolve
 IP-CIDR,202.57.196.0/23,no-resolve
 IP-CIDR,202.57.200.0/22,no-resolve
 IP-CIDR,202.57.200.0/23,no-resolve
-IP-CIDR,202.57.202.0/23,no-resolve
 IP-CIDR,202.57.202.0/24,no-resolve
 IP-CIDR,202.57.204.0/23,no-resolve
 IP-CIDR,202.57.206.0/23,no-resolve
@@ -131577,6 +131578,7 @@ IP-CIDR,2a0e:b107:1a34::/48,no-resolve
 IP-CIDR,2a0e:b107:2715::/48,no-resolve
 IP-CIDR,2a0e:b107:740::/44,no-resolve
 IP-CIDR,2a0e:d781::/32,no-resolve
+IP-CIDR,2a0e:dbc0::/46,no-resolve
 IP-CIDR,2a0e:ec01:7000::/38,no-resolve
 IP-CIDR,2a0e:ec03:8c0::/42,no-resolve
 IP-CIDR,2a0e:ec03:900::/44,no-resolve
@@ -132908,6 +132910,8 @@ IP-CIDR,45.137.40.0/24,no-resolve
 IP-CIDR,45.137.43.0/24,no-resolve
 IP-CIDR,45.137.52.0/24,no-resolve
 IP-CIDR,45.138.232.0/22,no-resolve
+IP-CIDR,45.142.220.0/24,no-resolve
+IP-CIDR,45.142.223.0/24,no-resolve
 IP-CIDR,45.149.16.0/22,no-resolve
 IP-CIDR,45.150.236.0/23,no-resolve
 IP-CIDR,45.152.24.0/22,no-resolve
