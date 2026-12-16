@@ -2,14 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/LM-Firefly/Rules, https://github.com/ACL4SSR/ACL4SSR, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-15 04:53:44
-# DOMAIN: 14
-# DOMAIN-SUFFIX: 357
+# UPDATED: 2026-12-16 08:22:35
+# DOMAIN: 15
+# DOMAIN-SUFFIX: 373
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 36
-# TOTAL: 411
+# TOTAL: 428
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,eaasserts-a.akamaihd.net
+DOMAIN,lv.queniujq.cn
 DOMAIN,origin-a.akamaihd.net
 DOMAIN,originasserts.akamaized.net
 DOMAIN,rtm.tnt-ea.com
@@ -56,11 +57,14 @@ DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
 DOMAIN-SUFFIX,cdn-qc.content.steamchina.com
 DOMAIN-SUFFIX,cdn-ws.content.steamchina.com
 DOMAIN-SUFFIX,cdp.cloud.unity3d.com
+DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,cn-playnow.com.cn
 DOMAIN-SUFFIX,csgo.wmsj.cn
 DOMAIN-SUFFIX,di.res.netease.com
+DOMAIN-SUFFIX,diablo.com
 DOMAIN-SUFFIX,diablo3.com
 DOMAIN-SUFFIX,diablo3.nosdn.127.net
+DOMAIN-SUFFIX,diablo4.com
 DOMAIN-SUFFIX,diabloimmortal.com
 DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,diddykongracing.com
@@ -69,6 +73,7 @@ DOMAIN-SUFFIX,dl.steam.clngaa.com
 DOMAIN-SUFFIX,dl.steam.ksyna.com
 DOMAIN-SUFFIX,donkeykongcountryreturns.com
 DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,dota2.wmsj.cn
 DOMAIN-SUFFIX,drmario-world.com
 DOMAIN-SUFFIX,ea.com
@@ -89,6 +94,7 @@ DOMAIN-SUFFIX,fortnite.com
 DOMAIN-SUFFIX,ginzasonypark.jp
 DOMAIN-SUFFIX,giratina.com
 DOMAIN-SUFFIX,gloryofheracles.com
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,hearthstone.nosdn.127.net
 DOMAIN-SUFFIX,helpshift.com
@@ -155,6 +161,7 @@ DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,nintendoswitchtogether.com
 DOMAIN-SUFFIX,nintendowifi.net
 DOMAIN-SUFFIX,nintendowii.com
+DOMAIN-SUFFIX,nuro.jp
 DOMAIN-SUFFIX,ol.epicgames.com
 DOMAIN-SUFFIX,origin.com
 DOMAIN-SUFFIX,overwatch.nosdn.127.net
@@ -167,6 +174,7 @@ DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
 DOMAIN-SUFFIX,playshow.io
 DOMAIN-SUFFIX,playshowtv.com
+DOMAIN-SUFFIX,playstation
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
 DOMAIN-SUFFIX,playstationnetwork.com
@@ -196,7 +204,10 @@ DOMAIN-SUFFIX,pokemonwifi.net
 DOMAIN-SUFFIX,roborecall.com
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,sc2.nosdn.127.net
+DOMAIN-SUFFIX,scea.com
 DOMAIN-SUFFIX,shadowcomplex.com
+DOMAIN-SUFFIX,so-net.ne.jp
+DOMAIN-SUFFIX,sony
 DOMAIN-SUFFIX,sony-africa.com
 DOMAIN-SUFFIX,sony-asia.com
 DOMAIN-SUFFIX,sony-europe.com
@@ -206,10 +217,12 @@ DOMAIN-SUFFIX,sony-mea.com
 DOMAIN-SUFFIX,sony-olympus-medical.com
 DOMAIN-SUFFIX,sony-promotion.eu
 DOMAIN-SUFFIX,sony-semicon.co.jp
+DOMAIN-SUFFIX,sony-semicon.com
 DOMAIN-SUFFIX,sony.at
 DOMAIN-SUFFIX,sony.ba
 DOMAIN-SUFFIX,sony.be
 DOMAIN-SUFFIX,sony.bg
+DOMAIN-SUFFIX,sony.biz
 DOMAIN-SUFFIX,sony.ca
 DOMAIN-SUFFIX,sony.ch
 DOMAIN-SUFFIX,sony.cl
@@ -284,8 +297,10 @@ DOMAIN-SUFFIX,sonydna.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,sonyged.com.cn
 DOMAIN-SUFFIX,sonyglobalsolutions.jp
+DOMAIN-SUFFIX,sonyinteractive.com
 DOMAIN-SUFFIX,sonykigyo.jp
 DOMAIN-SUFFIX,sonylatvija.com
+DOMAIN-SUFFIX,sonynetwork.co.jp
 DOMAIN-SUFFIX,sonypcl.jp
 DOMAIN-SUFFIX,sonypictures.com
 DOMAIN-SUFFIX,sonypicturesanimation.com
@@ -321,6 +336,7 @@ DOMAIN-SUFFIX,steam.ru.qtlglb.com
 DOMAIN-SUFFIX,steam.tv
 DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
 DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steamconnecttest.com
@@ -329,6 +345,7 @@ DOMAIN-SUFFIX,steamcontent.tnkjmec.com
 DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,steamgames.com
 DOMAIN-SUFFIX,steammobile.akamaized.net
+DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampipe-partner.akamaized.net
 DOMAIN-SUFFIX,steampipe.akamaized.net

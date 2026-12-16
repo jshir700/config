@@ -2,9 +2,9 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/LM-Firefly/Rules
-# UPDATED: 2026-12-15 04:53:44
-# DOMAIN-SUFFIX: 265
-# TOTAL: 265
+# UPDATED: 2026-12-16 08:22:35
+# DOMAIN-SUFFIX: 285
+# TOTAL: 285
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
 DOMAIN-SUFFIX,91.com
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,apollo-share.com
 DOMAIN-SUFFIX,apollo.auto
 DOMAIN-SUFFIX,baeapps.com
 DOMAIN-SUFFIX,baetyl.tech
+DOMAIN-SUFFIX,baidu
 DOMAIN-SUFFIX,baidu-1img.cn
 DOMAIN-SUFFIX,baidu-2img.cn
 DOMAIN-SUFFIX,baidu-3img.cn
@@ -118,6 +119,7 @@ DOMAIN-SUFFIX,chuanke.com
 DOMAIN-SUFFIX,cloud-control.top
 DOMAIN-SUFFIX,clouda.com
 DOMAIN-SUFFIX,cloudajs.org
+DOMAIN-SUFFIX,combofin.com
 DOMAIN-SUFFIX,content4ads.com
 DOMAIN-SUFFIX,daoru.in
 DOMAIN-SUFFIX,data-schema.org.cn
@@ -140,9 +142,23 @@ DOMAIN-SUFFIX,dusdn.net
 DOMAIN-SUFFIX,dushifen.com
 DOMAIN-SUFFIX,duurl.cn
 DOMAIN-SUFFIX,duxiaomai.net
+DOMAIN-SUFFIX,duxiaoman-int.com
+DOMAIN-SUFFIX,duxiaoman.com
+DOMAIN-SUFFIX,duxiaomanfintech.com
+DOMAIN-SUFFIX,duxiaomanfund.com
+DOMAIN-SUFFIX,duxiaomantech.com
 DOMAIN-SUFFIX,duxuetang.cn
 DOMAIN-SUFFIX,duxuetang.com
 DOMAIN-SUFFIX,dwz.cn
+DOMAIN-SUFFIX,dxm-cdn.com
+DOMAIN-SUFFIX,dxm-int.com
+DOMAIN-SUFFIX,dxmbaoxian.com
+DOMAIN-SUFFIX,dxmjinr.com
+DOMAIN-SUFFIX,dxmlcf.com
+DOMAIN-SUFFIX,dxmlcfintech.com
+DOMAIN-SUFFIX,dxmpay.com
+DOMAIN-SUFFIX,dxmstatic.com
+DOMAIN-SUFFIX,dxmyqh.com
 DOMAIN-SUFFIX,estrongs.com
 DOMAIN-SUFFIX,eyoubaidu.com
 DOMAIN-SUFFIX,fhldns.cn
@@ -170,6 +186,7 @@ DOMAIN-SUFFIX,jomocdn.net
 DOMAIN-SUFFIX,jomodns.cn
 DOMAIN-SUFFIX,jomodns.com
 DOMAIN-SUFFIX,jomodns.net
+DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,jpaas.cn
 DOMAIN-SUFFIX,kanduoduo.com.cn
 DOMAIN-SUFFIX,lasmasas.com
@@ -193,6 +210,7 @@ DOMAIN-SUFFIX,openrasp.net.cn
 DOMAIN-SUFFIX,openrasp.org
 DOMAIN-SUFFIX,openrasp.org.cn
 DOMAIN-SUFFIX,paddlepaddle.org.cn
+DOMAIN-SUFFIX,paydxm.com
 DOMAIN-SUFFIX,popincdn.com
 DOMAIN-SUFFIX,pubbcsapp.com
 DOMAIN-SUFFIX,qianqian.com
@@ -219,6 +237,7 @@ DOMAIN-SUFFIX,webgamehome.com
 DOMAIN-SUFFIX,wenku.in
 DOMAIN-SUFFIX,wshifen.com
 DOMAIN-SUFFIX,wssanguo.com
+DOMAIN-SUFFIX,xdrtc.com
 DOMAIN-SUFFIX,xianfae.com
 DOMAIN-SUFFIX,xiaodutv.cn
 DOMAIN-SUFFIX,xiaodutv.com
@@ -238,6 +257,7 @@ DOMAIN-SUFFIX,yjs-cdn7.com
 DOMAIN-SUFFIX,yjs-cdn8.com
 DOMAIN-SUFFIX,yjs-cdn9.com
 DOMAIN-SUFFIX,yjsops.com
+DOMAIN-SUFFIX,yoojia.com
 DOMAIN-SUFFIX,youyou.com
 DOMAIN-SUFFIX,youyou001.com
 DOMAIN-SUFFIX,yunjiasu-cdn-dnssec.net

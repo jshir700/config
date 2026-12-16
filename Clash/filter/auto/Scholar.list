@@ -2,10 +2,10 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/ACL4SSR/ACL4SSR, https://github.com/LM-Firefly/Rules, https://github.com/dler-io/Rules, https://github.com/ke1ewang/Profiles, https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-12-15 04:53:45
+# UPDATED: 2026-12-16 08:22:36
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 249
-# TOTAL: 250
+# DOMAIN-SUFFIX: 301
+# TOTAL: 302
 DOMAIN,scholar.google.com
 DOMAIN-SUFFIX,1lib.cloud
 DOMAIN-SUFFIX,1lib.domains
@@ -70,9 +70,11 @@ DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,cnki.net
 DOMAIN-SUFFIX,computer.org
 DOMAIN-SUFFIX,computingreviews.com
+DOMAIN-SUFFIX,comsoc.org
 DOMAIN-SUFFIX,cqvip.com
 DOMAIN-SUFFIX,crossref.org
 DOMAIN-SUFFIX,csiro.au
+DOMAIN-SUFFIX,datasheets360.com
 DOMAIN-SUFFIX,de1lib.org
 DOMAIN-SUFFIX,deepdyve.com
 DOMAIN-SUFFIX,degruyter.com
@@ -85,6 +87,8 @@ DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,elsevier-ae.com
 DOMAIN-SUFFIX,elsevier.com
 DOMAIN-SUFFIX,elsevier.io
+DOMAIN-SUFFIX,embs.org
+DOMAIN-SUFFIX,emcs.org
 DOMAIN-SUFFIX,emerald.com
 DOMAIN-SUFFIX,endnote.com
 DOMAIN-SUFFIX,engineeringvillage.com
@@ -96,13 +100,52 @@ DOMAIN-SUFFIX,gale.com
 DOMAIN-SUFFIX,galegroup.com
 DOMAIN-SUFFIX,geoscienceworld.org
 DOMAIN-SUFFIX,ggsrv.com
+DOMAIN-SUFFIX,globalspec.com
+DOMAIN-SUFFIX,grss-ieee.org
 DOMAIN-SUFFIX,hindawi.com
 DOMAIN-SUFFIX,hk1lib.org
 DOMAIN-SUFFIX,ic.ac.uk
 DOMAIN-SUFFIX,icevirtuallibrary.com
+DOMAIN-SUFFIX,ieee-aess.org
+DOMAIN-SUFFIX,ieee-cas.org
+DOMAIN-SUFFIX,ieee-ccnc.org
+DOMAIN-SUFFIX,ieee-ceda.org
+DOMAIN-SUFFIX,ieee-ecce.org
+DOMAIN-SUFFIX,ieee-edusociety.org
+DOMAIN-SUFFIX,ieee-ies.org
+DOMAIN-SUFFIX,ieee-ims.org
+DOMAIN-SUFFIX,ieee-into-focus.org
+DOMAIN-SUFFIX,ieee-isto.org
+DOMAIN-SUFFIX,ieee-npss.org
+DOMAIN-SUFFIX,ieee-pels.org
+DOMAIN-SUFFIX,ieee-pes.org
+DOMAIN-SUFFIX,ieee-ras.org
+DOMAIN-SUFFIX,ieee-region6.org
+DOMAIN-SUFFIX,ieee-sensors.org
+DOMAIN-SUFFIX,ieee-tems.org
+DOMAIN-SUFFIX,ieee-uffc.org
+DOMAIN-SUFFIX,ieee-vics.org
+DOMAIN-SUFFIX,ieee.ca
 DOMAIN-SUFFIX,ieee.org
+DOMAIN-SUFFIX,ieee.tv
+DOMAIN-SUFFIX,ieeeaps.org
 DOMAIN-SUFFIX,ieeecomputer.org
 DOMAIN-SUFFIX,ieeecomputersociety.org
+DOMAIN-SUFFIX,ieeecsc.org
+DOMAIN-SUFFIX,ieeecss.org
+DOMAIN-SUFFIX,ieeeday.org
+DOMAIN-SUFFIX,ieeedeis.org
+DOMAIN-SUFFIX,ieeefoundation.org
+DOMAIN-SUFFIX,ieeemagnetics.org
+DOMAIN-SUFFIX,ieeemce.org
+DOMAIN-SUFFIX,ieeenano.org
+DOMAIN-SUFFIX,ieeeoes.org
+DOMAIN-SUFFIX,ieeer10.org
+DOMAIN-SUFFIX,ieeer5.org
+DOMAIN-SUFFIX,ieeer8.org
+DOMAIN-SUFFIX,ieeesmc.org
+DOMAIN-SUFFIX,ieeesystemscouncil.org
+DOMAIN-SUFFIX,ieeeusa.org
 DOMAIN-SUFFIX,imf.org
 DOMAIN-SUFFIX,imperial.ac.uk
 DOMAIN-SUFFIX,imperial.insendi.com
@@ -111,6 +154,7 @@ DOMAIN-SUFFIX,informs.org
 DOMAIN-SUFFIX,iop.org
 DOMAIN-SUFFIX,isca-speech.org
 DOMAIN-SUFFIX,isiknowledge.com
+DOMAIN-SUFFIX,itsoc.org
 DOMAIN-SUFFIX,jamanetwork.com
 DOMAIN-SUFFIX,japanknowledge.com
 DOMAIN-SUFFIX,jbc.org
@@ -150,6 +194,7 @@ DOMAIN-SUFFIX,mit.edu
 DOMAIN-SUFFIX,mit.net
 DOMAIN-SUFFIX,mitpressjournals.org
 DOMAIN-SUFFIX,mpg.de
+DOMAIN-SUFFIX,mtt.org
 DOMAIN-SUFFIX,myilibrary.com
 DOMAIN-SUFFIX,nature.com
 DOMAIN-SUFFIX,ncbi.nlm.nih.gov
@@ -182,6 +227,7 @@ DOMAIN-SUFFIX,oxfordscholarlyeditions.com
 DOMAIN-SUFFIX,oxfordscholarship.com
 DOMAIN-SUFFIX,oxfordwesternmusic.com
 DOMAIN-SUFFIX,peerj.com
+DOMAIN-SUFFIX,photonicssociety.org
 DOMAIN-SUFFIX,physiology.org
 DOMAIN-SUFFIX,pkulaw.com
 DOMAIN-SUFFIX,plos.org
@@ -209,6 +255,7 @@ DOMAIN-SUFFIX,semanticscholar.org
 DOMAIN-SUFFIX,serialssolutions.com
 DOMAIN-SUFFIX,sg1lib.org
 DOMAIN-SUFFIX,siam.org
+DOMAIN-SUFFIX,signalprocessingsociety.org
 DOMAIN-SUFFIX,silverchair-cdn.com
 DOMAIN-SUFFIX,singlelogin.app
 DOMAIN-SUFFIX,singlelogin.me
@@ -217,12 +264,16 @@ DOMAIN-SUFFIX,spiedigitallibrary.org
 DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
 DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,standardsuniversity.org
 DOMAIN-SUFFIX,statsmakemecry.com
 DOMAIN-SUFFIX,tandf.co.uk
 DOMAIN-SUFFIX,tandfonline.com
 DOMAIN-SUFFIX,taylorandfrancis.com
 DOMAIN-SUFFIX,taylorfrancis.com
+DOMAIN-SUFFIX,technologyandsociety.org
+DOMAIN-SUFFIX,techstreet.com
 DOMAIN-SUFFIX,thelancet.com
+DOMAIN-SUFFIX,tryengineering.org
 DOMAIN-SUFFIX,turnitin.com
 DOMAIN-SUFFIX,uchicago.edu
 DOMAIN-SUFFIX,ucla.edu
@@ -234,6 +285,7 @@ DOMAIN-SUFFIX,universitypressscholarship.com
 DOMAIN-SUFFIX,uq.edu.au
 DOMAIN-SUFFIX,uq.h5p.com
 DOMAIN-SUFFIX,veryshortintroductions.com
+DOMAIN-SUFFIX,vtsociety.org
 DOMAIN-SUFFIX,wanfangdata.com
 DOMAIN-SUFFIX,wanfangdata.com.cn
 DOMAIN-SUFFIX,webofknowledge.com

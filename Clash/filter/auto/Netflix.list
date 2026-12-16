@@ -2,16 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GeQ1an/Rules, https://github.com/LM-Firefly/Rules, https://github.com/QiuSimons/Netflix_IP, https://github.com/zqzess/rule_for_quantumultX
-# UPDATED: 2026-12-15 04:53:44
+# UPDATED: 2026-12-16 08:22:35
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 30
 # DOMAIN-KEYWORD: 4
 # DOMAIN-WILDCARD: 1
+# DOMAIN-REGEX: 4
 # IP-CIDR: 1392
 # IP-CIDR6: 199
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 1631
+# TOTAL: 1635
 DOMAIN,e13252.dscg.akamaiedge.net
 DOMAIN,h-netflix.online-metrix.net
 DOMAIN,netflix.com.edgesuite.net
@@ -19,6 +20,14 @@ DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,dualstack.apiproxy-
 DOMAIN-KEYWORD,dualstack.ichnaea-web-
 DOMAIN-KEYWORD,netflixdnstest
+DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+URL-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+URL-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+URL-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+URL-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
 DOMAIN-SUFFIX,cookielaw.org
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,flxvpn.net

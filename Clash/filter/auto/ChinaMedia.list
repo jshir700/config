@@ -2,16 +2,16 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/LM-Firefly/Rules, https://github.com/ACL4SSR/ACL4SSR, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/zqzess/rule_for_quantumultX
-# UPDATED: 2026-12-15 04:53:44
+# UPDATED: 2026-12-16 08:22:35
 # DOMAIN: 83
-# DOMAIN-SUFFIX: 278
+# DOMAIN-SUFFIX: 285
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 62
 # IP-CIDR6: 29
 # PROCESS-NAME: 6
 # USER-AGENT: 36
 # URL-REGEX: 1
-# TOTAL: 497
+# TOTAL: 504
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
@@ -188,6 +188,8 @@ DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
 DOMAIN-SUFFIX,cctv.cn
 DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctv.com.cn
+DOMAIN-SUFFIX,cctv4g.com
 DOMAIN-SUFFIX,cctvlib.cn
 DOMAIN-SUFFIX,cctvlib.com.cn
 DOMAIN-SUFFIX,cctvlibrary.cn
@@ -198,9 +200,11 @@ DOMAIN-SUFFIX,cctvpro.com.cn
 DOMAIN-SUFFIX,cdn.zampdsp.com
 DOMAIN-SUFFIX,chinaepg.cn
 DOMAIN-SUFFIX,chinalive.com
+DOMAIN-SUFFIX,chinaott.com
 DOMAIN-SUFFIX,cibntv.net
 DOMAIN-SUFFIX,citv.net.cn
 DOMAIN-SUFFIX,cm.fancyapi.com
+DOMAIN-SUFFIX,cmgadx.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cnms.net.cn
 DOMAIN-SUFFIX,cntv.cn
@@ -239,6 +243,7 @@ DOMAIN-SUFFIX,hunaniptv.com
 DOMAIN-SUFFIX,hunantv.com
 DOMAIN-SUFFIX,i.qq.com
 DOMAIN-SUFFIX,ibkstore.com
+DOMAIN-SUFFIX,icntvcdn.com
 DOMAIN-SUFFIX,im9.com
 DOMAIN-SUFFIX,imgo.tv
 DOMAIN-SUFFIX,inter.iqiyi.com
@@ -347,6 +352,7 @@ DOMAIN-SUFFIX,xn--fiq53l90et9fpncc7joo6apn8a.cn
 DOMAIN-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.cn
 DOMAIN-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
 DOMAIN-SUFFIX,y.qq.com
+DOMAIN-SUFFIX,yangshipin.cn
 DOMAIN-SUFFIX,ykimg.com
 DOMAIN-SUFFIX,yo9.com
 DOMAIN-SUFFIX,yodou.com
@@ -359,6 +365,7 @@ DOMAIN-SUFFIX,youku.com
 DOMAIN-SUFFIX,youku.com.cn
 DOMAIN-SUFFIX,youku.org
 DOMAIN-SUFFIX,youqoo.net
+DOMAIN-SUFFIX,yspapp.cn
 DOMAIN-SUFFIX,zamplus.com
 DOMAIN-SUFFIX,zggbdszt.cn
 DOMAIN-SUFFIX,zggbdszt.com.cn
