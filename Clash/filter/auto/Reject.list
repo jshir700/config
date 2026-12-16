@@ -2,16 +2,16 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/ACL4SSR/ACL4SSR, https://github.com/NobyDa/Script, https://github.com/limbopro/Adblock4limbo, https://github.com/blackmatrix7/ios_rule_script, https://github.com/scomper/surge-list, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/yjqiang/surge_scripts, https://github.com/Loyalsoldier/clash-rules, https://github.com/zqzess/rule_for_quantumultX
-# UPDATED: 2026-12-16 08:22:36
+# UPDATED: 2026-12-16 23:24:03
 # DOMAIN: 30609
-# DOMAIN-SUFFIX: 325788
+# DOMAIN-SUFFIX: 325786
 # DOMAIN-KEYWORD: 282
 # DOMAIN-REGEX: 1
 # IP-CIDR: 529
 # IP-CIDR6: 4
 # USER-AGENT: 1
 # URL-REGEX: 13
-# TOTAL: 357227
+# TOTAL: 357225
 DOMAIN,0.code.cotsta.ru
 DOMAIN,0.net.easyjet.com
 DOMAIN,00-gov.cn
@@ -33844,7 +33844,6 @@ DOMAIN-SUFFIX,33109166.xyz
 DOMAIN-SUFFIX,331f7bf198.com
 DOMAIN-SUFFIX,331qka.cn
 DOMAIN-SUFFIX,3324.cn
-DOMAIN-SUFFIX,332a66da3b.18624e1f4c.com
 DOMAIN-SUFFIX,3332899.com
 DOMAIN-SUFFIX,3333withfox.net
 DOMAIN-SUFFIX,3336637.com
@@ -239893,7 +239892,6 @@ DOMAIN-SUFFIX,r2bv2igwyin2e52n.cfd
 DOMAIN-SUFFIX,r2d2.aotter.net
 DOMAIN-SUFFIX,r2fww1gz3681hu.cfd
 DOMAIN-SUFFIX,r2gf0vo139.ru
-DOMAIN-SUFFIX,r2iz8oumbi494w.rojlfbunpyet4jpfjv8348p.cfd
 DOMAIN-SUFFIX,r2pnq.montecarlovirtualtour.com
 DOMAIN-SUFFIX,r2r.utas.edu.au
 DOMAIN-SUFFIX,r2scft32et-manager.net.mydays.de
