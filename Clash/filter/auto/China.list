@@ -2,17 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GMOogway/shadowrocket-rules, https://github.com/LM-Firefly/Rules, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/GeQ1an/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/Loyalsoldier/clash-rules, https://github.com/gaoyifan/china-operator-ip, https://github.com/dler-io/Rules, https://github.com/zqzess/rule_for_quantumultX, https://github.com/misakaio/chnroutes2
-# UPDATED: 2026-12-17 18:59:14
-# DOMAIN: 151
-# DOMAIN-SUFFIX: 112539
+# UPDATED: 2026-12-18 18:34:20
+# DOMAIN: 148
+# DOMAIN-SUFFIX: 112606
 # DOMAIN-KEYWORD: 23
-# DOMAIN-REGEX: 7
-# IP-CIDR: 21707
+# DOMAIN-REGEX: 3
+# IP-CIDR: 21757
 # IP-CIDR6: 79
 # IP-ASN: 1
 # PROCESS-NAME: 5
 # USER-AGENT: 67
-# TOTAL: 134579
+# TOTAL: 134689
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -22,11 +22,9 @@ DOMAIN,22393.live.streamtheworld.com
 DOMAIN,59ec5453559f0.streamlock.net
 DOMAIN,5c3639aa99149.streamlock.net
 DOMAIN,a.xttv.top
-DOMAIN,ai.zhaomi.cn
 DOMAIN,aljazeera-eng-hd-live.hls.adaptive.level3.net
 DOMAIN,antvlive.ab5c6921.cdnviet.com
 DOMAIN,api.blipsandchitz.me
-DOMAIN,app.moegirl.org.cn
 DOMAIN,astro1.rastream.com
 DOMAIN,auth.wosms.cn
 DOMAIN,bbstv.clouducs.com
@@ -51,7 +49,6 @@ DOMAIN,hls.qguiyang.com
 DOMAIN,hls.qxtv0763.com
 DOMAIN,hls.wlrn.mobi
 DOMAIN,hmrz.wo.cn
-DOMAIN,hospital.pku.edu.cn
 DOMAIN,httpdvb.slave.ttcatv.tv
 DOMAIN,ip.istatmenus.app
 DOMAIN,jpts.sinovision.net
@@ -80,6 +77,9 @@ DOMAIN,liveanevia.mncnow.id
 DOMAIN,livecdn.fptplay.net
 DOMAIN,livecdnh2.tvanywhere.ae
 DOMAIN,lmt.scqstv.com
+DOMAIN,log-sdk.gifshow.com
+DOMAIN,log3-applog-hl.fqnovel.com
+DOMAIN,log5-applog-hl.fqnovel.com
 DOMAIN,m.567it.com
 DOMAIN,m3u8.file.leshantv.net
 DOMAIN,m3u8channel-bx.wuxianyaan.com
@@ -91,7 +91,6 @@ DOMAIN,m3u8channel.wuxianyaan.com
 DOMAIN,media.trrtv.com
 DOMAIN,mediaprima.rastream.com
 DOMAIN,mobile.ccdntech.com
-DOMAIN,moocs.unipus.cn
 DOMAIN,ms3.yichuntv.com
 DOMAIN,n18.rcs.revma.com
 DOMAIN,necgokr2-724.acs.wecandeo.com
@@ -112,7 +111,6 @@ DOMAIN,ntp5.aliyun.com
 DOMAIN,ntp5.tencent.com
 DOMAIN,ntp6.aliyun.com
 DOMAIN,ntp7.aliyun.com
-DOMAIN,opencourse.pku.edu.cn
 DOMAIN,origin-a.akamaihd.ne
 DOMAIN,ott-live.olympicchannel.com
 DOMAIN,play.jinnantv.top
@@ -120,10 +118,10 @@ DOMAIN,play.scrstv.com
 DOMAIN,play.sngdxsn.com
 DOMAIN,player.200877926.top
 DOMAIN,qqlivepull.seedata.top
+DOMAIN,rtlog3-applog-hl.fqnovel.com
+DOMAIN,rtlog5-applog-hl.fqnovel.com
 DOMAIN,seb.sason.top
 DOMAIN,sms.imagetasks.com
-DOMAIN,ss.bjmu.edu.cn
-DOMAIN,storage.moegirl.org.cn
 DOMAIN,stream.baoxinwen.com
 DOMAIN,stream.dybtv.com
 DOMAIN,stream.gsjqtv.com
@@ -141,7 +139,6 @@ DOMAIN,stream.zzgd.tv
 DOMAIN,stream0.tv41.ru
 DOMAIN,stream01.dqtv123.com
 DOMAIN,stream2.cprnetwork.org
-DOMAIN,study.163.com
 DOMAIN,tl.gscm.tv
 DOMAIN,tv.cnbeijing.xyz
 DOMAIN,tv.drs.hhtv.cc
@@ -193,14 +190,6 @@ DOMAIN-REGEX,"^https?:\/\/.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top).*$"
 URL-REGEX,"^https?:\/\/.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top).*$"
 DOMAIN-REGEX,"^https?:\/\/.+\.awsdns-cn-[0-9][a-e0-9]\.cn.*$"
 URL-REGEX,"^https?:\/\/.+\.awsdns-cn-[0-9][a-e0-9]\.cn.*$"
-DOMAIN-REGEX,"^https?:\/\/cdn\d-epicgames-\d+\.file\.myqcloud\.com.*$"
-URL-REGEX,"^https?:\/\/cdn\d-epicgames-\d+\.file\.myqcloud\.com.*$"
-DOMAIN-REGEX,"^https?:\/\/epicgames-download\d-\d+\.file\.myqcloud\.com.*$"
-URL-REGEX,"^https?:\/\/epicgames-download\d-\d+\.file\.myqcloud\.com.*$"
-DOMAIN-REGEX,"^https?:\/\/r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com.*$"
-URL-REGEX,"^https?:\/\/r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com.*$"
-DOMAIN-REGEX,"^https?:\/\/r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com.*$"
-URL-REGEX,"^https?:\/\/r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com.*$"
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -10815,6 +10804,7 @@ DOMAIN-SUFFIX,airchina.com
 DOMAIN-SUFFIX,airchinacargo.com
 DOMAIN-SUFFIX,airchinagroup.com
 DOMAIN-SUFFIX,airchinaim.com
+DOMAIN-SUFFIX,airchinalimited.com
 DOMAIN-SUFFIX,airchinamedia.com
 DOMAIN-SUFFIX,aircourses.com
 DOMAIN-SUFFIX,aircx.bid
@@ -11061,9 +11051,7 @@ DOMAIN-SUFFIX,ajwang.com
 DOMAIN-SUFFIX,ajxhgy.com
 DOMAIN-SUFFIX,ajzjfc.com
 DOMAIN-SUFFIX,ajzq.com
-DOMAIN-SUFFIX,ak-d.tripcdn.com
 DOMAIN-SUFFIX,ak-medical.net
-DOMAIN-SUFFIX,ak-v.tripcdn.com
 DOMAIN-SUFFIX,ak.cc
 DOMAIN-SUFFIX,ak005.com
 DOMAIN-SUFFIX,ak1ak1.com
@@ -11078,6 +11066,7 @@ DOMAIN-SUFFIX,akailibrary.com
 DOMAIN-SUFFIX,akamai.com
 DOMAIN-SUFFIX,akashadata.com
 DOMAIN-SUFFIX,akashic.cc
+DOMAIN-SUFFIX,akashop1.akamai.com
 DOMAIN-SUFFIX,akaxin.com
 DOMAIN-SUFFIX,akbchina.com
 DOMAIN-SUFFIX,akbing.com
@@ -12558,6 +12547,7 @@ DOMAIN-SUFFIX,aqzt.com
 DOMAIN-SUFFIX,aqzyzx.com
 DOMAIN-SUFFIX,ar-max.com
 DOMAIN-SUFFIX,ar0101.com
+DOMAIN-SUFFIX,arabic.people.com.cn.akadns99.net
 DOMAIN-SUFFIX,aragexpo.com
 DOMAIN-SUFFIX,araldite2014.com
 DOMAIN-SUFFIX,aranya.cc
@@ -12617,6 +12607,7 @@ DOMAIN-SUFFIX,ark301.com
 DOMAIN-SUFFIX,arkfeng.xyz
 DOMAIN-SUFFIX,arkfwq.com
 DOMAIN-SUFFIX,arkid.cc
+DOMAIN-SUFFIX,arknights.com
 DOMAIN-SUFFIX,arknightsframeassistant.com
 DOMAIN-SUFFIX,arkoo.com
 DOMAIN-SUFFIX,arkrdigital.com
@@ -12856,6 +12847,8 @@ DOMAIN-SUFFIX,asr-cn.com
 DOMAIN-SUFFIX,asrmicro.com
 DOMAIN-SUFFIX,assassinscreedcodenamejade.com
 DOMAIN-SUFFIX,assemblydragon.com
+DOMAIN-SUFFIX,assets.razerzone.com
+DOMAIN-SUFFIX,assets2.razerzone.com
 DOMAIN-SUFFIX,assrt.net
 DOMAIN-SUFFIX,assyrb.com
 DOMAIN-SUFFIX,astbbs.com
@@ -13124,6 +13117,7 @@ DOMAIN-SUFFIX,auxsmart.com
 DOMAIN-SUFFIX,auxsol.com
 DOMAIN-SUFFIX,auxsolcloud.com
 DOMAIN-SUFFIX,auxtelecom.com
+DOMAIN-SUFFIX,auxwy.com
 DOMAIN-SUFFIX,auxyl.com
 DOMAIN-SUFFIX,auyou.com
 DOMAIN-SUFFIX,av-ic.com
@@ -13137,6 +13131,7 @@ DOMAIN-SUFFIX,avanpa.com
 DOMAIN-SUFFIX,avanzacorp.com
 DOMAIN-SUFFIX,avaryholding.com
 DOMAIN-SUFFIX,avatamveda.com
+DOMAIN-SUFFIX,avatar.razerzone.com
 DOMAIN-SUFFIX,avatarmind.com
 DOMAIN-SUFFIX,avatr.com
 DOMAIN-SUFFIX,avc-mr.com
@@ -13358,6 +13353,8 @@ DOMAIN-SUFFIX,axjsw.com
 DOMAIN-SUFFIX,axjx.com
 DOMAIN-SUFFIX,axmro.com
 DOMAIN-SUFFIX,axnsc.com
+DOMAIN-SUFFIX,axon-assets-cdn.razerzone.com
+DOMAIN-SUFFIX,axon-download-cdn.razerzone.com
 DOMAIN-SUFFIX,axq66.com
 DOMAIN-SUFFIX,axqqq.com
 DOMAIN-SUFFIX,axqswm.net
@@ -19897,6 +19894,7 @@ DOMAIN-SUFFIX,cf8587a521017.beer
 DOMAIN-SUFFIX,cfachina.org
 DOMAIN-SUFFIX,cfanlost.com
 DOMAIN-SUFFIX,cfbond.com
+DOMAIN-SUFFIX,cfc108.com
 DOMAIN-SUFFIX,cfc365.com
 DOMAIN-SUFFIX,cfca-c.org
 DOMAIN-SUFFIX,cfcf1958.com
@@ -25733,6 +25731,8 @@ DOMAIN-SUFFIX,crisydney.com
 DOMAIN-SUFFIX,critokyo.com
 DOMAIN-SUFFIX,criwashington.com
 DOMAIN-SUFFIX,crjfw.com
+DOMAIN-SUFFIX,crl.alphassl.com
+DOMAIN-SUFFIX,crl2.alphassl.com
 DOMAIN-SUFFIX,crlf0710.com
 DOMAIN-SUFFIX,crlg.com
 DOMAIN-SUFFIX,crlintex.com
@@ -28025,6 +28025,8 @@ DOMAIN-SUFFIX,deaconhousewuxi.com
 DOMAIN-SUFFIX,deadnine.com
 DOMAIN-SUFFIX,deafchina.com
 DOMAIN-SUFFIX,deahu.com
+DOMAIN-SUFFIX,deals-assets-cdn.razerzone.com
+DOMAIN-SUFFIX,deals-images-cdn.razerzone.com
 DOMAIN-SUFFIX,dealsbank.com
 DOMAIN-SUFFIX,dealsmake.com
 DOMAIN-SUFFIX,deansys.com
@@ -28332,10 +28334,16 @@ DOMAIN-SUFFIX,devzeng.com
 DOMAIN-SUFFIX,deweier.com
 DOMAIN-SUFFIX,deweisi.net
 DOMAIN-SUFFIX,dewmobile.net
+DOMAIN-SUFFIX,dewu-inc.com
+DOMAIN-SUFFIX,dewu-inner.com
+DOMAIN-SUFFIX,dewu-inner.net
 DOMAIN-SUFFIX,dewu.com
 DOMAIN-SUFFIX,dewu.net
 DOMAIN-SUFFIX,dewucdn.com
+DOMAIN-SUFFIX,dewuhd.com
+DOMAIN-SUFFIX,dewuhui.com
 DOMAIN-SUFFIX,dewumall.com
+DOMAIN-SUFFIX,dewuyouhui.com
 DOMAIN-SUFFIX,dewx.net
 DOMAIN-SUFFIX,dexejhyxh.com
 DOMAIN-SUFFIX,dexi009.com
@@ -28934,7 +28942,6 @@ DOMAIN-SUFFIX,dima-industry.com
 DOMAIN-SUFFIX,dimei88.com
 DOMAIN-SUFFIX,dimeng.vip
 DOMAIN-SUFFIX,dimenspace.com
-DOMAIN-SUFFIX,dimg04.tripcdn.com
 DOMAIN-SUFFIX,dimocap.com
 DOMAIN-SUFFIX,dimolabel.com
 DOMAIN-SUFFIX,dimsmary.tech
@@ -29283,6 +29290,7 @@ DOMAIN-SUFFIX,dl-hr.com
 DOMAIN-SUFFIX,dl-kg.com
 DOMAIN-SUFFIX,dl-meitu.com
 DOMAIN-SUFFIX,dl-rc.com
+DOMAIN-SUFFIX,dl.razerzone.com
 DOMAIN-SUFFIX,dl0728.com
 DOMAIN-SUFFIX,dl23zx.com
 DOMAIN-SUFFIX,dl2link.com
@@ -30431,6 +30439,7 @@ DOMAIN-SUFFIX,du.biz
 DOMAIN-SUFFIX,du6fk.cn
 DOMAIN-SUFFIX,du7.com
 DOMAIN-SUFFIX,du8.com
+DOMAIN-SUFFIX,du8.ltd
 DOMAIN-SUFFIX,dualaid.com
 DOMAIN-SUFFIX,dualspace.com
 DOMAIN-SUFFIX,dualspacetech.com
@@ -30738,6 +30747,7 @@ DOMAIN-SUFFIX,dwforging.com
 DOMAIN-SUFFIX,dwgbj.com
 DOMAIN-SUFFIX,dwgszc.com
 DOMAIN-SUFFIX,dwgwatch.com
+DOMAIN-SUFFIX,dwhhd.com
 DOMAIN-SUFFIX,dwhy.net
 DOMAIN-SUFFIX,dwidc.com
 DOMAIN-SUFFIX,dwinput.com
@@ -32285,6 +32295,7 @@ DOMAIN-SUFFIX,emushroom.net
 DOMAIN-SUFFIX,emwan.com
 DOMAIN-SUFFIX,emzexzfp.com
 DOMAIN-SUFFIX,en-micro.com
+DOMAIN-SUFFIX,en.people.cn.akadns99.net
 DOMAIN-SUFFIX,en.tm
 DOMAIN-SUFFIX,en51.com
 DOMAIN-SUFFIX,en5static.com
@@ -32888,6 +32899,7 @@ DOMAIN-SUFFIX,euejia.com
 DOMAIN-SUFFIX,eueui.com
 DOMAIN-SUFFIX,eufc.org
 DOMAIN-SUFFIX,euforums.com
+DOMAIN-SUFFIX,eufycn.com
 DOMAIN-SUFFIX,euhhob.com
 DOMAIN-SUFFIX,eui.cc
 DOMAIN-SUFFIX,euibe.com
@@ -34526,7 +34538,6 @@ DOMAIN-SUFFIX,fiio.com
 DOMAIN-SUFFIX,fiio.com.cn
 DOMAIN-SUFFIX,fiio.net
 DOMAIN-SUFFIX,filcochina.com
-DOMAIN-SUFFIX,file.tripcdn.com
 DOMAIN-SUFFIX,filediag.com
 DOMAIN-SUFFIX,filez.com
 DOMAIN-SUFFIX,filfox.info
@@ -34956,6 +34967,7 @@ DOMAIN-SUFFIX,flxc.net
 DOMAIN-SUFFIX,flxdns.cn
 DOMAIN-SUFFIX,flxdns.com
 DOMAIN-SUFFIX,flxzz.com
+DOMAIN-SUFFIX,fly-airchina.com
 DOMAIN-SUFFIX,fly-exp.com
 DOMAIN-SUFFIX,fly139.com
 DOMAIN-SUFFIX,fly160.com
@@ -38257,6 +38269,8 @@ DOMAIN-SUFFIX,giffox.com
 DOMAIN-SUFFIX,gifhome.com
 DOMAIN-SUFFIX,gifpay.com
 DOMAIN-SUFFIX,gifshow.com
+DOMAIN-SUFFIX,giftatdw.com
+DOMAIN-SUFFIX,giftattoday.com
 DOMAIN-SUFFIX,giftres.com
 DOMAIN-SUFFIX,giftsbeijing.com
 DOMAIN-SUFFIX,gifu-pr.com
@@ -46887,6 +46901,7 @@ DOMAIN-SUFFIX,hotent.xyz
 DOMAIN-SUFFIX,hotgamehl.com
 DOMAIN-SUFFIX,hotgopark.com
 DOMAIN-SUFFIX,hotiis.com
+DOMAIN-SUFFIX,hotjk007.asia
 DOMAIN-SUFFIX,hotkidclub.com
 DOMAIN-SUFFIX,hotking.com
 DOMAIN-SUFFIX,hotlcd.com
@@ -50948,7 +50963,6 @@ DOMAIN-SUFFIX,imageplusplus.net
 DOMAIN-SUFFIX,imagepy.org
 DOMAIN-SUFFIX,imagerjt.com
 DOMAIN-SUFFIX,images-cache.com
-DOMAIN-SUFFIX,images3.tripcdn.com
 DOMAIN-SUFFIX,imagestoryai.com
 DOMAIN-SUFFIX,imagetotxt.com
 DOMAIN-SUFFIX,imagiclouds.com
@@ -51023,6 +51037,7 @@ DOMAIN-SUFFIX,img.beauty
 DOMAIN-SUFFIX,img.ink
 DOMAIN-SUFFIX,img.net
 DOMAIN-SUFFIX,img.run
+DOMAIN-SUFFIX,img.samsungapps.com.akadns99.net
 DOMAIN-SUFFIX,img.vin
 DOMAIN-SUFFIX,img001.com
 DOMAIN-SUFFIX,img005.com
@@ -51281,6 +51296,7 @@ DOMAIN-SUFFIX,info-insur.com
 DOMAIN-SUFFIX,info-monitor.com
 DOMAIN-SUFFIX,info-onesky.com
 DOMAIN-SUFFIX,info.cc
+DOMAIN-SUFFIX,info.support.web02.huawei.akadns99.net
 DOMAIN-SUFFIX,info10.com
 DOMAIN-SUFFIX,info110.com
 DOMAIN-SUFFIX,info35.com
@@ -52601,6 +52617,7 @@ DOMAIN-SUFFIX,j-smu.com
 DOMAIN-SUFFIX,j-techcnc.com
 DOMAIN-SUFFIX,j-test.com
 DOMAIN-SUFFIX,j-ui.com
+DOMAIN-SUFFIX,j.people.com.cn.akadns99.net
 DOMAIN-SUFFIX,j03og.app
 DOMAIN-SUFFIX,j1998.com
 DOMAIN-SUFFIX,j1j5q683cj.world
@@ -63403,6 +63420,7 @@ DOMAIN-SUFFIX,lxns.net
 DOMAIN-SUFFIX,lxny.vip
 DOMAIN-SUFFIX,lxq7t234u.shop
 DOMAIN-SUFFIX,lxqrmyy.com
+DOMAIN-SUFFIX,lxqskj.com
 DOMAIN-SUFFIX,lxrcsc.com
 DOMAIN-SUFFIX,lxsales.com
 DOMAIN-SUFFIX,lxsec.com
@@ -63859,8 +63877,10 @@ DOMAIN-SUFFIX,lzzy.net
 DOMAIN-SUFFIX,lzzyy.com
 DOMAIN-SUFFIX,m-edu.com
 DOMAIN-SUFFIX,m-hero.com
+DOMAIN-SUFFIX,m-mall-origin.icbc.perf.akadns99.net
 DOMAIN-SUFFIX,m-now.cn
 DOMAIN-SUFFIX,m-team.cc
+DOMAIN-SUFFIX,m.mall.icbc.com.cn.icbcweb.akadns99.net
 DOMAIN-SUFFIX,m.sohu
 DOMAIN-SUFFIX,m1.run
 DOMAIN-SUFFIX,m123.com
@@ -64345,6 +64365,7 @@ DOMAIN-SUFFIX,maobugames.com
 DOMAIN-SUFFIX,maodou.com
 DOMAIN-SUFFIX,maodouapp.com
 DOMAIN-SUFFIX,maodouketang.com
+DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoflag.net
 DOMAIN-SUFFIX,maogang.com
 DOMAIN-SUFFIX,maogepingbeauty.com
@@ -66511,6 +66532,8 @@ DOMAIN-SUFFIX,mobibao.com
 DOMAIN-SUFFIX,mobibrw.com
 DOMAIN-SUFFIX,mobike.com
 DOMAIN-SUFFIX,mobileanjian.com
+DOMAIN-SUFFIX,mobileapp-assets-staging.razerzone.com
+DOMAIN-SUFFIX,mobileapp-assets.razerzone.com
 DOMAIN-SUFFIX,mobilebone.org
 DOMAIN-SUFFIX,mobilegamebase.com
 DOMAIN-SUFFIX,mobilegamecdn.com
@@ -67522,7 +67545,6 @@ DOMAIN-SUFFIX,mybxg.com
 DOMAIN-SUFFIX,mycaidan.com
 DOMAIN-SUFFIX,mycaigou.com
 DOMAIN-SUFFIX,mycaijing.com
-DOMAIN-SUFFIX,mycall.click
 DOMAIN-SUFFIX,mycar58.com
 DOMAIN-SUFFIX,mycaraok.com
 DOMAIN-SUFFIX,mycarbar.com
@@ -67900,6 +67922,10 @@ DOMAIN-SUFFIX,mzyispmc.com
 DOMAIN-SUFFIX,mzyjfcn.com
 DOMAIN-SUFFIX,mzyun.ren
 DOMAIN-SUFFIX,mzyunyin.com
+DOMAIN-SUFFIX,mzyyfck.com
+DOMAIN-SUFFIX,mzyygb.com
+DOMAIN-SUFFIX,mzyygk.com
+DOMAIN-SUFFIX,mzyyzl.com
 DOMAIN-SUFFIX,mzyz.com
 DOMAIN-SUFFIX,mzzhgcc.com
 DOMAIN-SUFFIX,mzzjw.com
@@ -68350,6 +68376,7 @@ DOMAIN-SUFFIX,nbyeda.com
 DOMAIN-SUFFIX,nbyjrf.com
 DOMAIN-SUFFIX,nbyouth.com
 DOMAIN-SUFFIX,nbyyz.com
+DOMAIN-SUFFIX,nbyzfeyy.com
 DOMAIN-SUFFIX,nbyzyy.com
 DOMAIN-SUFFIX,nbzhongxin.com
 DOMAIN-SUFFIX,nbzhuzhai.com
@@ -68540,7 +68567,6 @@ DOMAIN-SUFFIX,neoschool.com
 DOMAIN-SUFFIX,neosey.com
 DOMAIN-SUFFIX,neoyon.com
 DOMAIN-SUFFIX,nep-logistics.com
-DOMAIN-SUFFIX,nephele.tripcdn.com
 DOMAIN-SUFFIX,neptcn.com
 DOMAIN-SUFFIX,neptunus.com
 DOMAIN-SUFFIX,neqtahotelshanghai.com
@@ -70679,6 +70705,7 @@ DOMAIN-SUFFIX,o2onet.com
 DOMAIN-SUFFIX,o2packs.com
 DOMAIN-SUFFIX,o2pcn.com
 DOMAIN-SUFFIX,o37o.net
+DOMAIN-SUFFIX,o3community.web03.huawei.akadns99.net
 DOMAIN-SUFFIX,o3ndix.com
 DOMAIN-SUFFIX,o571.com
 DOMAIN-SUFFIX,o5zyk9vu2d.com
@@ -70775,6 +70802,7 @@ DOMAIN-SUFFIX,ocsp.us.cdnetworks.com
 DOMAIN-SUFFIX,ocssaas.com
 DOMAIN-SUFFIX,oct-asia.com
 DOMAIN-SUFFIX,oct-cts.com
+DOMAIN-SUFFIX,octavedge.com
 DOMAIN-SUFFIX,octbay.com
 DOMAIN-SUFFIX,octcommercial.com
 DOMAIN-SUFFIX,octeshow.com
@@ -72019,6 +72047,7 @@ DOMAIN-SUFFIX,pandainc.cc
 DOMAIN-SUFFIX,pandapaint.net
 DOMAIN-SUFFIX,pandara.xyz
 DOMAIN-SUFFIX,pandaremit.com
+DOMAIN-SUFFIX,pandarzli.com
 DOMAIN-SUFFIX,pandateacher.com
 DOMAIN-SUFFIX,pandax.wiki
 DOMAIN-SUFFIX,pandolia.net
@@ -72501,6 +72530,7 @@ DOMAIN-SUFFIX,pengyaou.com
 DOMAIN-SUFFIX,pengyihotel.com
 DOMAIN-SUFFIX,pengyou.com
 DOMAIN-SUFFIX,pengyou.net
+DOMAIN-SUFFIX,pengyoudewu.com
 DOMAIN-SUFFIX,pengyoukan.com
 DOMAIN-SUFFIX,pengyuanled.com
 DOMAIN-SUFFIX,pengyuwei.net
@@ -72676,6 +72706,7 @@ DOMAIN-SUFFIX,phoemix.net
 DOMAIN-SUFFIX,phoenix-ea.com
 DOMAIN-SUFFIX,phoenixcenter.cn
 DOMAIN-SUFFIX,phoenixfilters.net
+DOMAIN-SUFFIX,phoenixmiles.com
 DOMAIN-SUFFIX,phoenixtea.org
 DOMAIN-SUFFIX,phoenixtv.com
 DOMAIN-SUFFIX,phoenixtv.com.cn
@@ -72791,7 +72822,6 @@ DOMAIN-SUFFIX,piasy.com
 DOMAIN-SUFFIX,piaviation.com
 DOMAIN-SUFFIX,pic-cname.cc
 DOMAIN-SUFFIX,pic-png.com
-DOMAIN-SUFFIX,pic.tripcdn.com
 DOMAIN-SUFFIX,pic16.com
 DOMAIN-SUFFIX,pic21.com
 DOMAIN-SUFFIX,pic315.com
@@ -73277,7 +73307,11 @@ DOMAIN-SUFFIX,pohover.com
 DOMAIN-SUFFIX,poikm.com
 DOMAIN-SUFFIX,point-memory.com
 DOMAIN-SUFFIX,poiuytw.com
+DOMAIN-SUFFIX,poizon-inner.com
+DOMAIN-SUFFIX,poizon-inner.net
+DOMAIN-SUFFIX,poizon-support.com
 DOMAIN-SUFFIX,poizon.com
+DOMAIN-SUFFIX,poizon.net
 DOMAIN-SUFFIX,poj.org
 DOMAIN-SUFFIX,pojianyunfu.com
 DOMAIN-SUFFIX,poke203.com
@@ -77041,6 +77075,8 @@ DOMAIN-SUFFIX,rayvision-tech.com
 DOMAIN-SUFFIX,rayvision.com
 DOMAIN-SUFFIX,raywit.com
 DOMAIN-SUFFIX,razerapi.com
+DOMAIN-SUFFIX,razerid-assets-staging.razerzone.com
+DOMAIN-SUFFIX,razerid-assets.razerzone.com
 DOMAIN-SUFFIX,razersynapse.com
 DOMAIN-SUFFIX,razerzone.com
 DOMAIN-SUFFIX,razrlele.com
@@ -77291,6 +77327,7 @@ DOMAIN-SUFFIX,regal-raptor.com
 DOMAIN-SUFFIX,regenchem.com
 DOMAIN-SUFFIX,regexlab.com
 DOMAIN-SUFFIX,regexr-cn.com
+DOMAIN-SUFFIX,regist.alphassl.com
 DOMAIN-SUFFIX,reglogo.net
 DOMAIN-SUFFIX,regltd.com
 DOMAIN-SUFFIX,regtm.com
@@ -77782,6 +77819,7 @@ DOMAIN-SUFFIX,rnhospital.com
 DOMAIN-SUFFIX,rnhy.net
 DOMAIN-SUFFIX,rnmachine.com
 DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,ro.com
 DOMAIN-SUFFIX,ro1029mango.com
 DOMAIN-SUFFIX,ro50.com
 DOMAIN-SUFFIX,ro8qwpaikd4kx.com
@@ -78414,6 +78452,7 @@ DOMAIN-SUFFIX,rushiwowen.org
 DOMAIN-SUFFIX,rushmail.com
 DOMAIN-SUFFIX,rushui.net
 DOMAIN-SUFFIX,russellluo.com
+DOMAIN-SUFFIX,russian.people.com.cn.akadns99.net
 DOMAIN-SUFFIX,rustfisher.com
 DOMAIN-SUFFIX,rustvnt.com
 DOMAIN-SUFFIX,rutbr.com
@@ -78520,6 +78559,7 @@ DOMAIN-SUFFIX,rzaide.com
 DOMAIN-SUFFIX,rzbxgc.com
 DOMAIN-SUFFIX,rzcdc.com
 DOMAIN-SUFFIX,rzcdz2.com
+DOMAIN-SUFFIX,rzcsassets.razerzone.com
 DOMAIN-SUFFIX,rzfanyi.com
 DOMAIN-SUFFIX,rzfdc.com
 DOMAIN-SUFFIX,rzfyu.com
@@ -80046,6 +80086,7 @@ DOMAIN-SUFFIX,seagullwatch.com
 DOMAIN-SUFFIX,seagullwatches.com
 DOMAIN-SUFFIX,seahisun.com
 DOMAIN-SUFFIX,seaide.com
+DOMAIN-SUFFIX,seal.alphassl.com
 DOMAIN-SUFFIX,sealaly.net
 DOMAIN-SUFFIX,sealand100.com
 DOMAIN-SUFFIX,sealandtableware.com
@@ -80122,6 +80163,9 @@ DOMAIN-SUFFIX,secure-chasle026.ink
 DOMAIN-SUFFIX,secure-chasle029.wiki
 DOMAIN-SUFFIX,secure-chasle039.wiki
 DOMAIN-SUFFIX,secure-chasle049.ink
+DOMAIN-SUFFIX,secure.alphassl.com
+DOMAIN-SUFFIX,secure.staging.alphassl.com
+DOMAIN-SUFFIX,secure2.alphassl.com
 DOMAIN-SUFFIX,secureqin.net
 DOMAIN-SUFFIX,securitycn.net
 DOMAIN-SUFFIX,securityeb.com
@@ -81129,6 +81173,7 @@ DOMAIN-SUFFIX,shcljoy.com
 DOMAIN-SUFFIX,shclkj.com
 DOMAIN-SUFFIX,shcmer.com
 DOMAIN-SUFFIX,shcmhr.com
+DOMAIN-SUFFIX,shcmnet.com
 DOMAIN-SUFFIX,shcngz.com
 DOMAIN-SUFFIX,shcsinfo.com
 DOMAIN-SUFFIX,shcstheatre.com
@@ -81843,6 +81888,7 @@ DOMAIN-SUFFIX,shiyus.com
 DOMAIN-SUFFIX,shiyutianqi.com
 DOMAIN-SUFFIX,shizhanxia.com
 DOMAIN-SUFFIX,shizhuang-inc.com
+DOMAIN-SUFFIX,shizhuang-inc.net
 DOMAIN-SUFFIX,shizhuolin.com
 DOMAIN-SUFFIX,shizhuonet.com
 DOMAIN-SUFFIX,shjakfyy.com
@@ -83523,6 +83569,7 @@ DOMAIN-SUFFIX,skjcsc.com
 DOMAIN-SUFFIX,skktec.com
 DOMAIN-SUFFIX,skl.net
 DOMAIN-SUFFIX,skland.com
+DOMAIN-SUFFIX,skland.net
 DOMAIN-SUFFIX,skldoor.com
 DOMAIN-SUFFIX,sklinux.com
 DOMAIN-SUFFIX,skmgc.com
@@ -84533,6 +84580,7 @@ DOMAIN-SUFFIX,sp588.cc
 DOMAIN-SUFFIX,sp588.net
 DOMAIN-SUFFIX,sp888.net
 DOMAIN-SUFFIX,sp910.com
+DOMAIN-SUFFIX,space-pek4.welink.web03.huawei.akadns99.net
 DOMAIN-SUFFIX,space1688.com
 DOMAIN-SUFFIX,spacechina.com
 DOMAIN-SUFFIX,spaceestar.com
@@ -85050,7 +85098,6 @@ DOMAIN-SUFFIX,starxn.com
 DOMAIN-SUFFIX,staryea.com
 DOMAIN-SUFFIX,stat-nba.com
 DOMAIN-SUFFIX,static.cdnetworks.com
-DOMAIN-SUFFIX,static.tripcdn.com
 DOMAIN-SUFFIX,static163.net
 DOMAIN-SUFFIX,staticaa.com
 DOMAIN-SUFFIX,staticdn.net
@@ -85061,6 +85108,7 @@ DOMAIN-SUFFIX,statickksmg.com
 DOMAIN-SUFFIX,staticmeow.com
 DOMAIN-SUFFIX,statics.cc
 DOMAIN-SUFFIX,staticsdd.com
+DOMAIN-SUFFIX,staticsim.com
 DOMAIN-SUFFIX,staticsoe.com
 DOMAIN-SUFFIX,staticsoem.com
 DOMAIN-SUFFIX,staticswin.com
@@ -86327,6 +86375,10 @@ DOMAIN-SUFFIX,symf-crm.com
 DOMAIN-SUFFIX,symtc.com
 DOMAIN-SUFFIX,syn-tron.com
 DOMAIN-SUFFIX,syn029.com
+DOMAIN-SUFFIX,synapse-x-assets-staging.razerzone.com
+DOMAIN-SUFFIX,synapse-x-assets.razerzone.com
+DOMAIN-SUFFIX,synapse3ui-common-staging.razerzone.com
+DOMAIN-SUFFIX,synapse3ui-common.razerzone.com
 DOMAIN-SUFFIX,synball.com
 DOMAIN-SUFFIX,syncedoffplanet.com
 DOMAIN-SUFFIX,syncozymes.com
@@ -87379,6 +87431,7 @@ DOMAIN-SUFFIX,ta39.com
 DOMAIN-SUFFIX,taaas.org
 DOMAIN-SUFFIX,taagoo.com
 DOMAIN-SUFFIX,tabalt.net
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tabbitbrowser.com
 DOMAIN-SUFFIX,tableauxmly.com
 DOMAIN-SUFFIX,tabuzhe.com
@@ -87844,6 +87897,7 @@ DOMAIN-SUFFIX,tapd.cn
 DOMAIN-SUFFIX,tapd.com.cn
 DOMAIN-SUFFIX,tapdata.net
 DOMAIN-SUFFIX,tapimg.com
+DOMAIN-SUFFIX,tapimg.net
 DOMAIN-SUFFIX,tapjoytech.com
 DOMAIN-SUFFIX,tapnow.art
 DOMAIN-SUFFIX,tapnow.media
@@ -92196,7 +92250,6 @@ DOMAIN-SUFFIX,uboxol.com
 DOMAIN-SUFFIX,uboxs.com
 DOMAIN-SUFFIX,ubs001.com
 DOMAIN-SUFFIX,ubssdic.com
-DOMAIN-SUFFIX,ubt.tripcdn.com
 DOMAIN-SUFFIX,ubtrobot.com
 DOMAIN-SUFFIX,ubuant.com
 DOMAIN-SUFFIX,ubuntukylin.com
@@ -92491,6 +92544,7 @@ DOMAIN-SUFFIX,ukve4smo9gapv.com
 DOMAIN-SUFFIX,ukvisacenterd.com
 DOMAIN-SUFFIX,ulab360.com
 DOMAIN-SUFFIX,ulamps.com
+DOMAIN-SUFFIX,ulanzistudio.com
 DOMAIN-SUFFIX,ulanzou.com
 DOMAIN-SUFFIX,ulapia.com
 DOMAIN-SUFFIX,ule.com
@@ -95246,7 +95300,6 @@ DOMAIN-SUFFIX,webportalapi.com
 DOMAIN-SUFFIX,webpower.asia
 DOMAIN-SUFFIX,webpowerchina.com
 DOMAIN-SUFFIX,webqxs.com
-DOMAIN-SUFFIX,webresource.tripcdn.com
 DOMAIN-SUFFIX,webrtc.win
 DOMAIN-SUFFIX,websbook.com
 DOMAIN-SUFFIX,websec1.com
@@ -97250,6 +97303,7 @@ DOMAIN-SUFFIX,womei.org
 DOMAIN-SUFFIX,womeifilm.com
 DOMAIN-SUFFIX,womeimenye.com
 DOMAIN-SUFFIX,women-heart.com
+DOMAIN-SUFFIX,womendedw.com
 DOMAIN-SUFFIX,womenofchina.com
 DOMAIN-SUFFIX,wonadea.com
 DOMAIN-SUFFIX,wonder-link.net
@@ -97450,6 +97504,7 @@ DOMAIN-SUFFIX,wozhuan.com
 DOMAIN-SUFFIX,wp-china-yes.net
 DOMAIN-SUFFIX,wp-hz.com
 DOMAIN-SUFFIX,wpan123.com
+DOMAIN-SUFFIX,wpassets-gamma.com
 DOMAIN-SUFFIX,wpbattery.com
 DOMAIN-SUFFIX,wpcio.com
 DOMAIN-SUFFIX,wpcsh.com
@@ -98099,8 +98154,10 @@ DOMAIN-SUFFIX,wwstat.com
 DOMAIN-SUFFIX,www-666789.com
 DOMAIN-SUFFIX,www-76244.com
 DOMAIN-SUFFIX,www-jabuank-co-jp.net
+DOMAIN-SUFFIX,www.alphassl.com
 DOMAIN-SUFFIX,www.cdnetworks.com
 DOMAIN-SUFFIX,www.cg
+DOMAIN-SUFFIX,www.dell-brand.com
 DOMAIN-SUFFIX,www.djivideos.com
 DOMAIN-SUFFIX,www.epsonconnect.com
 DOMAIN-SUFFIX,www.gov.mo
@@ -99248,6 +99305,7 @@ DOMAIN-SUFFIX,xhsf.com
 DOMAIN-SUFFIX,xhslink.com
 DOMAIN-SUFFIX,xhslw.com
 DOMAIN-SUFFIX,xhsmlt.com
+DOMAIN-SUFFIX,xhsrcdn.com
 DOMAIN-SUFFIX,xhsrmyy.com
 DOMAIN-SUFFIX,xhsxmt.com
 DOMAIN-SUFFIX,xhsyqx.com
@@ -105692,7 +105750,6 @@ DOMAIN-SUFFIX,youhundao.com
 DOMAIN-SUFFIX,youhuohao.com
 DOMAIN-SUFFIX,youhutong.com
 DOMAIN-SUFFIX,youideal.net
-DOMAIN-SUFFIX,youimg1.tripcdn.com
 DOMAIN-SUFFIX,youinsh.com
 DOMAIN-SUFFIX,youj.com
 DOMAIN-SUFFIX,youjiajk.com
@@ -108016,7 +108073,6 @@ DOMAIN-SUFFIX,zbgedu.com
 DOMAIN-SUFFIX,zbgl.net
 DOMAIN-SUFFIX,zbhbkj.com
 DOMAIN-SUFFIX,zbhouse.com
-DOMAIN-SUFFIX,zbhuafx.com
 DOMAIN-SUFFIX,zbii.com
 DOMAIN-SUFFIX,zbinfo.net
 DOMAIN-SUFFIX,zbintel.com
@@ -113169,6 +113225,7 @@ IP-CIDR,101.96.192.0/18,no-resolve
 IP-CIDR,101.96.8.0/22,no-resolve
 IP-CIDR,101.99.96.0/19,no-resolve
 IP-CIDR,102.141.200.0/24,no-resolve
+IP-CIDR,102.220.89.0/24,no-resolve
 IP-CIDR,102.220.90.0/24,no-resolve
 IP-CIDR,102.38.229.0/24,no-resolve
 IP-CIDR,103.1.10.0/23,no-resolve
@@ -115149,6 +115206,7 @@ IP-CIDR,103.36.132.0/22,no-resolve
 IP-CIDR,103.36.136.0/22,no-resolve
 IP-CIDR,103.36.160.0/19,no-resolve
 IP-CIDR,103.36.160.0/21,no-resolve
+IP-CIDR,103.36.164.0/22,no-resolve
 IP-CIDR,103.36.164.0/24,no-resolve
 IP-CIDR,103.36.165.0/24,no-resolve
 IP-CIDR,103.36.165.0/29,no-resolve
@@ -115935,7 +115993,6 @@ IP-CIDR,103.79.200.0/23,no-resolve
 IP-CIDR,103.79.202.0/24,no-resolve
 IP-CIDR,103.79.208.0/21,no-resolve
 IP-CIDR,103.79.228.0/23,no-resolve
-IP-CIDR,103.79.229.0/24,no-resolve
 IP-CIDR,103.79.24.0/21,no-resolve
 IP-CIDR,103.79.24.0/22,no-resolve
 IP-CIDR,103.79.24.0/23,no-resolve
@@ -116197,7 +116254,6 @@ IP-CIDR,103.96.8.0/22,no-resolve
 IP-CIDR,103.96.80.0/22,no-resolve
 IP-CIDR,103.97.112.0/21,no-resolve
 IP-CIDR,103.97.112.0/22,no-resolve
-IP-CIDR,103.97.112.0/23,no-resolve
 IP-CIDR,103.97.128.0/22,no-resolve
 IP-CIDR,103.97.144.0/21,no-resolve
 IP-CIDR,103.97.144.0/22,no-resolve
@@ -116754,7 +116810,6 @@ IP-CIDR,110.165.40.0/21,no-resolve
 IP-CIDR,110.165.48.0/20,no-resolve
 IP-CIDR,110.166.0.0/15,no-resolve
 IP-CIDR,110.172.192.0/18,no-resolve
-IP-CIDR,110.172.200.0/21,no-resolve
 IP-CIDR,110.173.0.0/19,no-resolve
 IP-CIDR,110.173.16.0/20,no-resolve
 IP-CIDR,110.173.192.0/19,no-resolve
@@ -117213,7 +117268,6 @@ IP-CIDR,112.73.112.0/23,no-resolve
 IP-CIDR,112.73.115.0/24,no-resolve
 IP-CIDR,112.73.116.0/24,no-resolve
 IP-CIDR,112.73.118.0/23,no-resolve
-IP-CIDR,112.73.118.0/24,no-resolve
 IP-CIDR,112.73.120.0/21,no-resolve
 IP-CIDR,112.73.128.0/17,no-resolve
 IP-CIDR,112.73.64.0/18,no-resolve
@@ -117313,15 +117367,11 @@ IP-CIDR,113.31.96.0/19,no-resolve
 IP-CIDR,113.44.0.0/14,no-resolve
 IP-CIDR,113.44.0.0/16,no-resolve
 IP-CIDR,113.45.0.0/18,no-resolve
-IP-CIDR,113.45.102.0/23,no-resolve
-IP-CIDR,113.45.104.0/21,no-resolve
 IP-CIDR,113.45.112.0/21,no-resolve
-IP-CIDR,113.45.112.0/22,no-resolve
 IP-CIDR,113.45.120.0/22,no-resolve
 IP-CIDR,113.45.128.0/17,no-resolve
 IP-CIDR,113.45.64.0/19,no-resolve
 IP-CIDR,113.45.96.0/20,no-resolve
-IP-CIDR,113.45.96.0/22,no-resolve
 IP-CIDR,113.46.0.0/16,no-resolve
 IP-CIDR,113.47.0.0/18,no-resolve
 IP-CIDR,113.47.104.0/22,no-resolve
@@ -117433,7 +117483,6 @@ IP-CIDR,114.112.94.0/23,no-resolve
 IP-CIDR,114.112.96.0/21,no-resolve
 IP-CIDR,114.113.0.0/16,no-resolve
 IP-CIDR,114.113.0.0/17,no-resolve
-IP-CIDR,114.113.112.0/20,no-resolve
 IP-CIDR,114.113.120.0/21,no-resolve
 IP-CIDR,114.113.128.0/21,no-resolve
 IP-CIDR,114.113.140.0/22,no-resolve
@@ -117451,7 +117500,6 @@ IP-CIDR,114.113.208.0/21,no-resolve
 IP-CIDR,114.113.221.0/24,no-resolve
 IP-CIDR,114.113.223.0/24,no-resolve
 IP-CIDR,114.113.224.0/20,no-resolve
-IP-CIDR,114.113.64.0/22,no-resolve
 IP-CIDR,114.113.66.0/24,no-resolve
 IP-CIDR,114.113.88.0/21,no-resolve
 IP-CIDR,114.114.0.0/15,no-resolve
@@ -118051,7 +118099,6 @@ IP-CIDR,117.132.0.0/15,no-resolve
 IP-CIDR,117.134.0.0/17,no-resolve
 IP-CIDR,117.134.128.0/18,no-resolve
 IP-CIDR,117.134.212.0/23,no-resolve
-IP-CIDR,117.134.218.0/23,no-resolve
 IP-CIDR,117.134.222.0/23,no-resolve
 IP-CIDR,117.134.232.0/22,no-resolve
 IP-CIDR,117.134.236.0/23,no-resolve
@@ -118878,11 +118925,8 @@ IP-CIDR,120.132.156.0/22,no-resolve
 IP-CIDR,120.132.160.0/20,no-resolve
 IP-CIDR,120.132.176.0/24,no-resolve
 IP-CIDR,120.132.177.0/24,no-resolve
-IP-CIDR,120.132.178.0/24,no-resolve
-IP-CIDR,120.132.179.0/24,no-resolve
-IP-CIDR,120.132.180.0/24,no-resolve
-IP-CIDR,120.132.181.0/24,no-resolve
-IP-CIDR,120.132.182.0/23,no-resolve
+IP-CIDR,120.132.178.0/23,no-resolve
+IP-CIDR,120.132.180.0/22,no-resolve
 IP-CIDR,120.132.184.0/21,no-resolve
 IP-CIDR,120.132.192.0/23,no-resolve
 IP-CIDR,120.132.194.0/23,no-resolve
@@ -118895,7 +118939,7 @@ IP-CIDR,120.132.226.0/23,no-resolve
 IP-CIDR,120.132.228.0/22,no-resolve
 IP-CIDR,120.132.231.0/24,no-resolve
 IP-CIDR,120.132.232.0/21,no-resolve
-IP-CIDR,120.132.240.0/23,no-resolve
+IP-CIDR,120.132.240.0/24,no-resolve
 IP-CIDR,120.132.241.0/24,no-resolve
 IP-CIDR,120.132.242.0/23,no-resolve
 IP-CIDR,120.132.244.0/22,no-resolve
@@ -120316,7 +120360,6 @@ IP-CIDR,140.249.28.0/32,no-resolve
 IP-CIDR,140.250.0.0/16,no-resolve
 IP-CIDR,140.255.0.0/16,no-resolve
 IP-CIDR,140.75.0.0/16,no-resolve
-IP-CIDR,141.11.51.0/24,no-resolve
 IP-CIDR,142.70.0.0/16,no-resolve
 IP-CIDR,142.70.0.0/17,no-resolve
 IP-CIDR,142.70.128.0/21,no-resolve
@@ -121099,6 +121142,7 @@ IP-CIDR,175.27.0.0/16,no-resolve
 IP-CIDR,175.30.0.0/15,no-resolve
 IP-CIDR,175.42.0.0/15,no-resolve
 IP-CIDR,175.44.0.0/16,no-resolve
+IP-CIDR,175.45.177.0/24,no-resolve
 IP-CIDR,175.45.178.0/23,no-resolve
 IP-CIDR,175.45.179.0/24,no-resolve
 IP-CIDR,175.46.0.0/15,no-resolve
@@ -121187,10 +121231,7 @@ IP-CIDR,180.184.32.0/19,no-resolve
 IP-CIDR,180.184.6.0/23,no-resolve
 IP-CIDR,180.184.64.0/19,no-resolve
 IP-CIDR,180.184.96.0/21,no-resolve
-IP-CIDR,180.186.38.0/23,no-resolve
 IP-CIDR,180.186.38.0/24,no-resolve
-IP-CIDR,180.186.40.0/22,no-resolve
-IP-CIDR,180.186.44.0/24,no-resolve
 IP-CIDR,180.188.0.0/17,no-resolve
 IP-CIDR,180.188.16.0/20,no-resolve
 IP-CIDR,180.188.16.0/21,no-resolve
@@ -121661,6 +121702,7 @@ IP-CIDR,2001:dc7:10::/44,no-resolve
 IP-CIDR,2001:dc7:2000::/35,no-resolve
 IP-CIDR,2001:dc7:200::/39,no-resolve
 IP-CIDR,2001:dc7:20::/43,no-resolve
+IP-CIDR,2001:dc7:3::/48,no-resolve
 IP-CIDR,2001:dc7:4000::/34,no-resolve
 IP-CIDR,2001:dc7:400::/38,no-resolve
 IP-CIDR,2001:dc7:40::/42,no-resolve
@@ -121808,7 +121850,16 @@ IP-CIDR,202.102.224.0/19,no-resolve
 IP-CIDR,202.103.0.0/16,no-resolve
 IP-CIDR,202.104.0.0/14,no-resolve
 IP-CIDR,202.104.0.0/15,no-resolve
-IP-CIDR,202.106.0.0/16,no-resolve
+IP-CIDR,202.106.0.0/18,no-resolve
+IP-CIDR,202.106.112.0/21,no-resolve
+IP-CIDR,202.106.120.0/22,no-resolve
+IP-CIDR,202.106.124.0/24,no-resolve
+IP-CIDR,202.106.125.0/24,no-resolve
+IP-CIDR,202.106.126.0/24,no-resolve
+IP-CIDR,202.106.127.0/24,no-resolve
+IP-CIDR,202.106.128.0/17,no-resolve
+IP-CIDR,202.106.64.0/19,no-resolve
+IP-CIDR,202.106.96.0/20,no-resolve
 IP-CIDR,202.107.0.0/17,no-resolve
 IP-CIDR,202.107.128.0/17,no-resolve
 IP-CIDR,202.108.0.0/15,no-resolve
@@ -121816,9 +121867,9 @@ IP-CIDR,202.108.0.0/18,no-resolve
 IP-CIDR,202.108.112.0/22,no-resolve
 IP-CIDR,202.108.116.0/23,no-resolve
 IP-CIDR,202.108.118.0/24,no-resolve
-IP-CIDR,202.108.119.0/24,no-resolve
 IP-CIDR,202.108.120.0/21,no-resolve
 IP-CIDR,202.108.128.0/17,no-resolve
+IP-CIDR,202.108.130.0/24,no-resolve
 IP-CIDR,202.108.64.0/19,no-resolve
 IP-CIDR,202.108.96.0/20,no-resolve
 IP-CIDR,202.109.0.0/16,no-resolve
@@ -121835,8 +121886,6 @@ IP-CIDR,202.111.230.0/24,no-resolve
 IP-CIDR,202.111.240.0/23,no-resolve
 IP-CIDR,202.111.242.0/24,no-resolve
 IP-CIDR,202.111.244.0/22,no-resolve
-IP-CIDR,202.111.244.0/24,no-resolve
-IP-CIDR,202.111.246.0/23,no-resolve
 IP-CIDR,202.111.248.0/24,no-resolve
 IP-CIDR,202.111.32.0/24,no-resolve
 IP-CIDR,202.111.33.0/25,no-resolve
@@ -121874,10 +121923,8 @@ IP-CIDR,202.122.132.0/24,no-resolve
 IP-CIDR,202.122.32.0/21,no-resolve
 IP-CIDR,202.122.64.0/19,no-resolve
 IP-CIDR,202.123.106.0/23,no-resolve
-IP-CIDR,202.123.107.0/24,no-resolve
 IP-CIDR,202.123.108.0/24,no-resolve
 IP-CIDR,202.123.110.0/23,no-resolve
-IP-CIDR,202.123.110.0/24,no-resolve
 IP-CIDR,202.123.116.0/22,no-resolve
 IP-CIDR,202.123.120.0/22,no-resolve
 IP-CIDR,202.123.96.0/20,no-resolve
@@ -122262,8 +122309,6 @@ IP-CIDR,202.57.192.0/23,no-resolve
 IP-CIDR,202.57.196.0/22,no-resolve
 IP-CIDR,202.57.196.0/23,no-resolve
 IP-CIDR,202.57.200.0/22,no-resolve
-IP-CIDR,202.57.200.0/23,no-resolve
-IP-CIDR,202.57.202.0/24,no-resolve
 IP-CIDR,202.57.204.0/23,no-resolve
 IP-CIDR,202.57.206.0/23,no-resolve
 IP-CIDR,202.57.212.0/22,no-resolve
@@ -122539,8 +122584,6 @@ IP-CIDR,203.105.96.0/19,no-resolve
 IP-CIDR,203.107.0.0/17,no-resolve
 IP-CIDR,203.107.0.0/19,no-resolve
 IP-CIDR,203.107.112.0/21,no-resolve
-IP-CIDR,203.107.112.0/24,no-resolve
-IP-CIDR,203.107.116.0/22,no-resolve
 IP-CIDR,203.107.120.0/22,no-resolve
 IP-CIDR,203.107.124.0/23,no-resolve
 IP-CIDR,203.107.13.0/24,no-resolve
@@ -122551,10 +122594,14 @@ IP-CIDR,203.107.26.0/23,no-resolve
 IP-CIDR,203.107.28.0/22,no-resolve
 IP-CIDR,203.107.32.0/19,no-resolve
 IP-CIDR,203.107.32.0/20,no-resolve
+IP-CIDR,203.107.32.0/23,no-resolve
+IP-CIDR,203.107.36.0/22,no-resolve
+IP-CIDR,203.107.40.0/21,no-resolve
+IP-CIDR,203.107.48.0/21,no-resolve
 IP-CIDR,203.107.52.0/22,no-resolve
 IP-CIDR,203.107.56.0/21,no-resolve
+IP-CIDR,203.107.56.0/22,no-resolve
 IP-CIDR,203.107.6.0/24,no-resolve
-IP-CIDR,203.107.60.0/22,no-resolve
 IP-CIDR,203.107.64.0/18,no-resolve
 IP-CIDR,203.107.70.0/23,no-resolve
 IP-CIDR,203.107.72.0/21,no-resolve
@@ -122877,16 +122924,11 @@ IP-CIDR,203.191.64.0/18,no-resolve
 IP-CIDR,203.191.7.0/24,no-resolve
 IP-CIDR,203.192.0.0/19,no-resolve
 IP-CIDR,203.192.1.0/24,no-resolve
-IP-CIDR,203.192.10.0/24,no-resolve
 IP-CIDR,203.192.16.0/24,no-resolve
 IP-CIDR,203.192.2.0/23,no-resolve
-IP-CIDR,203.192.2.0/24,no-resolve
 IP-CIDR,203.192.24.0/23,no-resolve
 IP-CIDR,203.192.4.0/22,no-resolve
-IP-CIDR,203.192.4.0/24,no-resolve
-IP-CIDR,203.192.6.0/23,no-resolve
 IP-CIDR,203.192.8.0/21,no-resolve
-IP-CIDR,203.192.8.0/23,no-resolve
 IP-CIDR,203.193.224.0/19,no-resolve
 IP-CIDR,203.193.81.60/30,no-resolve
 IP-CIDR,203.194.120.0/21,no-resolve
@@ -122900,7 +122942,6 @@ IP-CIDR,203.195.113.0/24,no-resolve
 IP-CIDR,203.195.114.0/24,no-resolve
 IP-CIDR,203.195.118.0/24,no-resolve
 IP-CIDR,203.195.128.0/17,no-resolve
-IP-CIDR,203.195.226.0/23,no-resolve
 IP-CIDR,203.195.64.0/19,no-resolve
 IP-CIDR,203.196.0.0/20,no-resolve
 IP-CIDR,203.196.0.0/21,no-resolve
@@ -123698,6 +123739,12 @@ IP-CIDR,203.86.96.0/20,no-resolve
 IP-CIDR,203.86.96.0/23,no-resolve
 IP-CIDR,203.88.160.0/24,no-resolve
 IP-CIDR,203.88.192.0/19,no-resolve
+IP-CIDR,203.88.192.0/20,no-resolve
+IP-CIDR,203.88.208.0/21,no-resolve
+IP-CIDR,203.88.216.0/23,no-resolve
+IP-CIDR,203.88.218.0/24,no-resolve
+IP-CIDR,203.88.219.0/24,no-resolve
+IP-CIDR,203.88.220.0/22,no-resolve
 IP-CIDR,203.88.32.0/19,no-resolve
 IP-CIDR,203.89.0.0/22,no-resolve
 IP-CIDR,203.89.100.0/22,no-resolve
@@ -123898,7 +123945,6 @@ IP-CIDR,210.5.148.0/23,no-resolve
 IP-CIDR,210.5.150.0/24,no-resolve
 IP-CIDR,210.5.151.0/24,no-resolve
 IP-CIDR,210.5.152.0/21,no-resolve
-IP-CIDR,210.5.22.0/24,no-resolve
 IP-CIDR,210.5.56.0/21,no-resolve
 IP-CIDR,210.5.56.0/24,no-resolve
 IP-CIDR,210.5.58.0/23,no-resolve
@@ -123941,10 +123987,12 @@ IP-CIDR,210.72.128.0/19,no-resolve
 IP-CIDR,210.72.160.0/19,no-resolve
 IP-CIDR,210.72.192.0/19,no-resolve
 IP-CIDR,210.72.224.0/20,no-resolve
-IP-CIDR,210.72.226.0/23,no-resolve
 IP-CIDR,210.72.233.0/24,no-resolve
 IP-CIDR,210.72.236.0/22,no-resolve
 IP-CIDR,210.72.240.0/21,no-resolve
+IP-CIDR,210.72.242.0/24,no-resolve
+IP-CIDR,210.72.244.0/24,no-resolve
+IP-CIDR,210.72.247.0/24,no-resolve
 IP-CIDR,210.73.0.0/17,no-resolve
 IP-CIDR,210.73.0.0/18,no-resolve
 IP-CIDR,210.73.112.0/20,no-resolve
@@ -123995,10 +124043,13 @@ IP-CIDR,210.77.128.0/19,no-resolve
 IP-CIDR,210.77.128.0/20,no-resolve
 IP-CIDR,210.77.144.0/20,no-resolve
 IP-CIDR,210.77.176.0/20,no-resolve
+IP-CIDR,210.77.181.0/24,no-resolve
 IP-CIDR,210.77.183.0/24,no-resolve
+IP-CIDR,210.77.184.0/24,no-resolve
 IP-CIDR,210.77.185.0/24,no-resolve
 IP-CIDR,210.77.186.0/23,no-resolve
 IP-CIDR,210.77.188.0/24,no-resolve
+IP-CIDR,210.77.190.0/24,no-resolve
 IP-CIDR,210.77.192.0/18,no-resolve
 IP-CIDR,210.77.32.0/19,no-resolve
 IP-CIDR,210.77.64.0/19,no-resolve
@@ -124044,7 +124095,6 @@ IP-CIDR,211.144.0.0/12,no-resolve
 IP-CIDR,211.144.0.0/13,no-resolve
 IP-CIDR,211.144.0.0/18,no-resolve
 IP-CIDR,211.144.0.0/19,no-resolve
-IP-CIDR,211.144.10.0/24,no-resolve
 IP-CIDR,211.144.100.0/22,no-resolve
 IP-CIDR,211.144.104.0/22,no-resolve
 IP-CIDR,211.144.108.0/23,no-resolve
@@ -124054,7 +124104,6 @@ IP-CIDR,211.144.112.0/24,no-resolve
 IP-CIDR,211.144.114.0/23,no-resolve
 IP-CIDR,211.144.115.0/24,no-resolve
 IP-CIDR,211.144.118.0/23,no-resolve
-IP-CIDR,211.144.12.0/22,no-resolve
 IP-CIDR,211.144.120.0/21,no-resolve
 IP-CIDR,211.144.128.0/19,no-resolve
 IP-CIDR,211.144.128.0/20,no-resolve
@@ -124069,18 +124118,16 @@ IP-CIDR,211.144.155.0/24,no-resolve
 IP-CIDR,211.144.156.0/22,no-resolve
 IP-CIDR,211.144.156.0/23,no-resolve
 IP-CIDR,211.144.158.0/24,no-resolve
-IP-CIDR,211.144.16.0/22,no-resolve
 IP-CIDR,211.144.192.0/18,no-resolve
 IP-CIDR,211.144.192.0/20,no-resolve
-IP-CIDR,211.144.20.0/24,no-resolve
-IP-CIDR,211.144.22.0/24,no-resolve
 IP-CIDR,211.144.224.0/19,no-resolve
-IP-CIDR,211.144.24.0/24,no-resolve
-IP-CIDR,211.144.27.0/24,no-resolve
-IP-CIDR,211.144.28.0/23,no-resolve
-IP-CIDR,211.144.32.0/19,no-resolve
+IP-CIDR,211.144.32.0/24,no-resolve
+IP-CIDR,211.144.33.0/24,no-resolve
+IP-CIDR,211.144.34.0/23,no-resolve
+IP-CIDR,211.144.36.0/22,no-resolve
+IP-CIDR,211.144.40.0/21,no-resolve
+IP-CIDR,211.144.48.0/20,no-resolve
 IP-CIDR,211.144.64.0/19,no-resolve
-IP-CIDR,211.144.9.0/24,no-resolve
 IP-CIDR,211.144.96.0/23,no-resolve
 IP-CIDR,211.145.0.0/18,no-resolve
 IP-CIDR,211.145.64.0/20,no-resolve
@@ -124105,9 +124152,11 @@ IP-CIDR,211.147.64.0/19,no-resolve
 IP-CIDR,211.147.8.0/22,no-resolve
 IP-CIDR,211.148.0.0/18,no-resolve
 IP-CIDR,211.148.128.0/18,no-resolve
+IP-CIDR,211.148.17.0/24,no-resolve
 IP-CIDR,211.148.18.0/23,no-resolve
 IP-CIDR,211.148.192.0/19,no-resolve
 IP-CIDR,211.148.20.0/23,no-resolve
+IP-CIDR,211.148.22.0/24,no-resolve
 IP-CIDR,211.148.24.0/23,no-resolve
 IP-CIDR,211.148.30.0/23,no-resolve
 IP-CIDR,211.149.128.0/17,no-resolve
@@ -124257,39 +124306,48 @@ IP-CIDR,211.160.120.0/24,no-resolve
 IP-CIDR,211.160.14.0/23,no-resolve
 IP-CIDR,211.160.14.0/24,no-resolve
 IP-CIDR,211.160.16.0/21,no-resolve
-IP-CIDR,211.160.16.0/23,no-resolve
 IP-CIDR,211.160.160.0/19,no-resolve
 IP-CIDR,211.160.161.0/24,no-resolve
 IP-CIDR,211.160.162.0/23,no-resolve
-IP-CIDR,211.160.164.0/22,no-resolve
+IP-CIDR,211.160.165.0/24,no-resolve
+IP-CIDR,211.160.166.0/23,no-resolve
 IP-CIDR,211.160.168.0/24,no-resolve
+IP-CIDR,211.160.17.0/24,no-resolve
 IP-CIDR,211.160.170.0/24,no-resolve
 IP-CIDR,211.160.171.0/24,no-resolve
 IP-CIDR,211.160.172.0/22,no-resolve
-IP-CIDR,211.160.176.0/20,no-resolve
+IP-CIDR,211.160.176.0/23,no-resolve
+IP-CIDR,211.160.179.0/24,no-resolve
 IP-CIDR,211.160.18.0/24,no-resolve
+IP-CIDR,211.160.180.0/22,no-resolve
+IP-CIDR,211.160.184.0/23,no-resolve
+IP-CIDR,211.160.186.0/24,no-resolve
+IP-CIDR,211.160.188.0/22,no-resolve
 IP-CIDR,211.160.194.0/23,no-resolve
+IP-CIDR,211.160.194.0/24,no-resolve
 IP-CIDR,211.160.196.0/24,no-resolve
 IP-CIDR,211.160.202.0/23,no-resolve
+IP-CIDR,211.160.202.0/24,no-resolve
 IP-CIDR,211.160.204.0/23,no-resolve
-IP-CIDR,211.160.21.0/24,no-resolve
-IP-CIDR,211.160.22.0/24,no-resolve
+IP-CIDR,211.160.204.0/24,no-resolve
 IP-CIDR,211.160.24.0/22,no-resolve
 IP-CIDR,211.160.240.0/20,no-resolve
-IP-CIDR,211.160.240.0/21,no-resolve
+IP-CIDR,211.160.240.0/22,no-resolve
+IP-CIDR,211.160.245.0/24,no-resolve
 IP-CIDR,211.160.25.0/24,no-resolve
-IP-CIDR,211.160.250.0/24,no-resolve
 IP-CIDR,211.160.253.0/24,no-resolve
-IP-CIDR,211.160.26.0/23,no-resolve
+IP-CIDR,211.160.26.0/24,no-resolve
 IP-CIDR,211.160.28.0/23,no-resolve
 IP-CIDR,211.160.36.0/23,no-resolve
 IP-CIDR,211.160.4.0/23,no-resolve
 IP-CIDR,211.160.46.0/23,no-resolve
+IP-CIDR,211.160.47.0/24,no-resolve
+IP-CIDR,211.160.5.0/24,no-resolve
 IP-CIDR,211.160.62.0/23,no-resolve
+IP-CIDR,211.160.63.0/24,no-resolve
 IP-CIDR,211.160.72.0/21,no-resolve
-IP-CIDR,211.160.74.0/23,no-resolve
-IP-CIDR,211.160.76.0/22,no-resolve
 IP-CIDR,211.160.8.0/22,no-resolve
+IP-CIDR,211.160.8.0/24,no-resolve
 IP-CIDR,211.160.80.0/20,no-resolve
 IP-CIDR,211.161.0.0/20,no-resolve
 IP-CIDR,211.161.100.0/22,no-resolve
@@ -124315,9 +124373,6 @@ IP-CIDR,211.162.200.0/22,no-resolve
 IP-CIDR,211.162.64.0/20,no-resolve
 IP-CIDR,211.165.0.0/16,no-resolve
 IP-CIDR,211.166.0.0/16,no-resolve
-IP-CIDR,211.166.245.0/24,no-resolve
-IP-CIDR,211.166.253.0/24,no-resolve
-IP-CIDR,211.166.6.0/24,no-resolve
 IP-CIDR,211.167.112.0/22,no-resolve
 IP-CIDR,211.167.116.0/24,no-resolve
 IP-CIDR,211.167.117.0/24,no-resolve
@@ -124383,20 +124438,18 @@ IP-CIDR,211.97.160.0/21,no-resolve
 IP-CIDR,211.97.176.0/20,no-resolve
 IP-CIDR,211.97.192.0/18,no-resolve
 IP-CIDR,211.98.0.0/16,no-resolve
-IP-CIDR,211.99.10.0/24,no-resolve
 IP-CIDR,211.99.103.0/24,no-resolve
+IP-CIDR,211.99.104.0/21,no-resolve
 IP-CIDR,211.99.112.0/22,no-resolve
 IP-CIDR,211.99.116.0/24,no-resolve
 IP-CIDR,211.99.117.0/24,no-resolve
 IP-CIDR,211.99.118.0/23,no-resolve
-IP-CIDR,211.99.12.0/24,no-resolve
 IP-CIDR,211.99.120.0/23,no-resolve
 IP-CIDR,211.99.122.0/24,no-resolve
 IP-CIDR,211.99.123.0/24,no-resolve
 IP-CIDR,211.99.124.0/22,no-resolve
 IP-CIDR,211.99.128.0/18,no-resolve
 IP-CIDR,211.99.128.0/20,no-resolve
-IP-CIDR,211.99.14.0/23,no-resolve
 IP-CIDR,211.99.16.0/23,no-resolve
 IP-CIDR,211.99.160.0/20,no-resolve
 IP-CIDR,211.99.160.0/22,no-resolve
@@ -124412,12 +124465,15 @@ IP-CIDR,211.99.217.0/24,no-resolve
 IP-CIDR,211.99.218.0/23,no-resolve
 IP-CIDR,211.99.220.0/22,no-resolve
 IP-CIDR,211.99.24.0/21,no-resolve
+IP-CIDR,211.99.24.0/24,no-resolve
+IP-CIDR,211.99.27.0/24,no-resolve
+IP-CIDR,211.99.31.0/24,no-resolve
 IP-CIDR,211.99.32.0/19,no-resolve
 IP-CIDR,211.99.64.0/18,no-resolve
 IP-CIDR,211.99.64.0/19,no-resolve
 IP-CIDR,211.99.8.0/21,no-resolve
-IP-CIDR,211.99.9.0/24,no-resolve
 IP-CIDR,211.99.96.0/20,no-resolve
+IP-CIDR,211.99.96.0/21,no-resolve
 IP-CIDR,212.103.62.0/24,no-resolve
 IP-CIDR,212.129.128.0/17,no-resolve
 IP-CIDR,212.129.224.0/19,no-resolve
@@ -124655,8 +124711,7 @@ IP-CIDR,218.96.71.0/24,no-resolve
 IP-CIDR,218.97.0.0/17,no-resolve
 IP-CIDR,218.97.0.0/19,no-resolve
 IP-CIDR,218.97.128.0/17,no-resolve
-IP-CIDR,218.97.15.0/24,no-resolve
-IP-CIDR,218.97.16.0/24,no-resolve
+IP-CIDR,218.97.14.0/24,no-resolve
 IP-CIDR,218.97.160.0/19,no-resolve
 IP-CIDR,218.97.192.0/19,no-resolve
 IP-CIDR,218.97.21.0/24,no-resolve
@@ -124678,6 +124733,7 @@ IP-CIDR,218.97.39.208/29,no-resolve
 IP-CIDR,218.97.39.216/30,no-resolve
 IP-CIDR,218.97.39.220/31,no-resolve
 IP-CIDR,218.97.39.224/27,no-resolve
+IP-CIDR,218.97.4.0/24,no-resolve
 IP-CIDR,218.97.40.0/21,no-resolve
 IP-CIDR,218.97.48.0/20,no-resolve
 IP-CIDR,218.97.64.0/18,no-resolve
@@ -125177,19 +125233,17 @@ IP-CIDR,222.126.145.0/24,no-resolve
 IP-CIDR,222.126.160.0/21,no-resolve
 IP-CIDR,222.126.168.0/22,no-resolve
 IP-CIDR,222.126.172.0/23,no-resolve
+IP-CIDR,222.126.174.0/23,no-resolve
 IP-CIDR,222.126.174.144/28,no-resolve
 IP-CIDR,222.126.174.40/29,no-resolve
 IP-CIDR,222.126.174.76/30,no-resolve
 IP-CIDR,222.126.174.88/29,no-resolve
-IP-CIDR,222.126.175.0/24,no-resolve
-IP-CIDR,222.126.176.0/20,no-resolve
 IP-CIDR,222.126.176.0/29,no-resolve
 IP-CIDR,222.126.178.0/23,no-resolve
 IP-CIDR,222.126.178.0/24,no-resolve
 IP-CIDR,222.126.180.0/22,no-resolve
 IP-CIDR,222.126.184.0/21,no-resolve
 IP-CIDR,222.126.188.0/22,no-resolve
-IP-CIDR,222.126.192.0/18,no-resolve
 IP-CIDR,222.126.192.0/21,no-resolve
 IP-CIDR,222.126.198.0/23,no-resolve
 IP-CIDR,222.126.200.100/30,no-resolve
@@ -125217,7 +125271,6 @@ IP-CIDR,222.126.224.0/22,no-resolve
 IP-CIDR,222.126.230.0/23,no-resolve
 IP-CIDR,222.126.232.0/23,no-resolve
 IP-CIDR,222.126.240.0/22,no-resolve
-IP-CIDR,222.126.241.0/24,no-resolve
 IP-CIDR,222.126.242.0/24,no-resolve
 IP-CIDR,222.126.244.0/23,no-resolve
 IP-CIDR,222.126.244.0/24,no-resolve
@@ -128213,7 +128266,6 @@ IP-CIDR,2404:c640::/32,no-resolve
 IP-CIDR,2404:c940::/32,no-resolve
 IP-CIDR,2404:c940::/48,no-resolve
 IP-CIDR,2404:c9c0::/32,no-resolve
-IP-CIDR,2404:ccc0:263::/48,no-resolve
 IP-CIDR,2404:cd00::/32,no-resolve
 IP-CIDR,2404:d040::/32,no-resolve
 IP-CIDR,2404:d080::/32,no-resolve
@@ -130157,6 +130209,7 @@ IP-CIDR,2408:8a00:e000::/35,no-resolve
 IP-CIDR,2408:8a01::/36,no-resolve
 IP-CIDR,2408:8a02:b110::/44,no-resolve
 IP-CIDR,2408:8a02:b120::/44,no-resolve
+IP-CIDR,2408:8a03:ef00::/40,no-resolve
 IP-CIDR,2408:8a04:8000::/36,no-resolve
 IP-CIDR,2408:8a04:e000::/40,no-resolve
 IP-CIDR,2408:8a05:6000::/35,no-resolve
@@ -130388,7 +130441,6 @@ IP-CIDR,240a:a010::/28,no-resolve
 IP-CIDR,240a:a020::/30,no-resolve
 IP-CIDR,240a:a024::/31,no-resolve
 IP-CIDR,240a:a026::/32,no-resolve
-IP-CIDR,240a:a027:190::/48,no-resolve
 IP-CIDR,240a:a027:1::/48,no-resolve
 IP-CIDR,240a:a027:2::/47,no-resolve
 IP-CIDR,240a:a031::/32,no-resolve
@@ -130400,6 +130452,52 @@ IP-CIDR,240a:a080::/25,no-resolve
 IP-CIDR,240a:a100::/24,no-resolve
 IP-CIDR,240a:a200::/23,no-resolve
 IP-CIDR,240a:a400::/22,no-resolve
+IP-CIDR,240a:a400::/26,no-resolve
+IP-CIDR,240a:a440::/30,no-resolve
+IP-CIDR,240a:a444::/31,no-resolve
+IP-CIDR,240a:a447::/32,no-resolve
+IP-CIDR,240a:a448::/29,no-resolve
+IP-CIDR,240a:a450::/28,no-resolve
+IP-CIDR,240a:a460::/28,no-resolve
+IP-CIDR,240a:a470::/29,no-resolve
+IP-CIDR,240a:a479::/32,no-resolve
+IP-CIDR,240a:a47a::/31,no-resolve
+IP-CIDR,240a:a47c::/30,no-resolve
+IP-CIDR,240a:a480::/25,no-resolve
+IP-CIDR,240a:a500::/25,no-resolve
+IP-CIDR,240a:a580::/27,no-resolve
+IP-CIDR,240a:a5a0::/29,no-resolve
+IP-CIDR,240a:a5a8::/31,no-resolve
+IP-CIDR,240a:a5ab::/32,no-resolve
+IP-CIDR,240a:a5ac::/30,no-resolve
+IP-CIDR,240a:a5b0::/28,no-resolve
+IP-CIDR,240a:a5c0::/30,no-resolve
+IP-CIDR,240a:a5c5::/32,no-resolve
+IP-CIDR,240a:a5c6::/31,no-resolve
+IP-CIDR,240a:a5c8::/29,no-resolve
+IP-CIDR,240a:a5d0::/28,no-resolve
+IP-CIDR,240a:a5e0::/27,no-resolve
+IP-CIDR,240a:a600::/25,no-resolve
+IP-CIDR,240a:a680::/28,no-resolve
+IP-CIDR,240a:a690::/30,no-resolve
+IP-CIDR,240a:a694::/31,no-resolve
+IP-CIDR,240a:a696::/32,no-resolve
+IP-CIDR,240a:a698::/29,no-resolve
+IP-CIDR,240a:a6a0::/27,no-resolve
+IP-CIDR,240a:a6c0::/26,no-resolve
+IP-CIDR,240a:a700::/30,no-resolve
+IP-CIDR,240a:a705::/32,no-resolve
+IP-CIDR,240a:a706::/31,no-resolve
+IP-CIDR,240a:a708::/29,no-resolve
+IP-CIDR,240a:a710::/28,no-resolve
+IP-CIDR,240a:a720::/27,no-resolve
+IP-CIDR,240a:a740::/27,no-resolve
+IP-CIDR,240a:a760::/29,no-resolve
+IP-CIDR,240a:a768::/30,no-resolve
+IP-CIDR,240a:a76c::/32,no-resolve
+IP-CIDR,240a:a76e::/31,no-resolve
+IP-CIDR,240a:a770::/28,no-resolve
+IP-CIDR,240a:a780::/25,no-resolve
 IP-CIDR,240a:a800::/31,no-resolve
 IP-CIDR,240a:a804::/31,no-resolve
 IP-CIDR,240a:a807::/32,no-resolve
@@ -130415,6 +130513,15 @@ IP-CIDR,240a:a840::/26,no-resolve
 IP-CIDR,240a:a880::/25,no-resolve
 IP-CIDR,240a:a900::/24,no-resolve
 IP-CIDR,240a:aa00::/23,no-resolve
+IP-CIDR,240a:aa00::/25,no-resolve
+IP-CIDR,240a:aa80::/26,no-resolve
+IP-CIDR,240a:aac0::/27,no-resolve
+IP-CIDR,240a:aae0::/30,no-resolve
+IP-CIDR,240a:aae4::/32,no-resolve
+IP-CIDR,240a:aae6::/31,no-resolve
+IP-CIDR,240a:aae8::/29,no-resolve
+IP-CIDR,240a:aaf0::/28,no-resolve
+IP-CIDR,240a:ab00::/24,no-resolve
 IP-CIDR,240a:ac00::/22,no-resolve
 IP-CIDR,240a:c000::/20,no-resolve
 IP-CIDR,240a:c000::/25,no-resolve
@@ -132899,6 +133006,7 @@ IP-CIDR,43.241.16.0/22,no-resolve
 IP-CIDR,43.241.16.0/23,no-resolve
 IP-CIDR,43.241.168.0/21,no-resolve
 IP-CIDR,43.241.176.0/21,no-resolve
+IP-CIDR,43.241.176.0/22,no-resolve
 IP-CIDR,43.241.180.0/22,no-resolve
 IP-CIDR,43.241.184.0/22,no-resolve
 IP-CIDR,43.241.208.0/20,no-resolve
@@ -133014,7 +133122,6 @@ IP-CIDR,43.248.144.0/21,no-resolve
 IP-CIDR,43.248.176.0/20,no-resolve
 IP-CIDR,43.248.184.0/21,no-resolve
 IP-CIDR,43.248.192.0/20,no-resolve
-IP-CIDR,43.248.196.0/22,no-resolve
 IP-CIDR,43.248.2.0/23,no-resolve
 IP-CIDR,43.248.20.0/22,no-resolve
 IP-CIDR,43.248.200.0/21,no-resolve
@@ -133932,7 +134039,6 @@ IP-CIDR,59.111.18.0/23,no-resolve
 IP-CIDR,59.111.21.0/24,no-resolve
 IP-CIDR,59.111.22.0/24,no-resolve
 IP-CIDR,59.111.24.0/22,no-resolve
-IP-CIDR,59.111.32.0/24,no-resolve
 IP-CIDR,59.111.35.0/24,no-resolve
 IP-CIDR,59.111.40.0/21,no-resolve
 IP-CIDR,59.111.64.0/19,no-resolve
