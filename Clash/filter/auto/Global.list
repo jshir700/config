@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/Loyalsoldier/clash-rules, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-18 18:33:12
+# UPDATED: 2026-12-19 18:02:29
 # DOMAIN: 344
-# DOMAIN-SUFFIX: 36086
+# DOMAIN-SUFFIX: 36087
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 143
 # IP-CIDR6: 5
 # PROCESS-NAME: 1
 # USER-AGENT: 9
-# TOTAL: 36631
+# TOTAL: 36632
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -17602,6 +17602,7 @@ DOMAIN-SUFFIX,itol.ac.uk
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itrace.ac.uk
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsaol.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com

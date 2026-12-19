@@ -2,14 +2,14 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/GMOogway/shadowrocket-rules
-# UPDATED: 2026-12-18 18:33:12
+# UPDATED: 2026-12-19 18:02:29
 # DOMAIN: 289
-# DOMAIN-SUFFIX: 26656
+# DOMAIN-SUFFIX: 26657
 # DOMAIN-KEYWORD: 14
 # DOMAIN-REGEX: 151
 # IP-CIDR: 15
 # USER-AGENT: 1
-# TOTAL: 27126
+# TOTAL: 27127
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -13646,6 +13646,7 @@ DOMAIN-SUFFIX,itmedia.co.jp
 DOMAIN-SUFFIX,itnel.com
 DOMAIN-SUFFIX,itools.info
 DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
 DOMAIN-SUFFIX,itsfuck.com
 DOMAIN-SUFFIX,itshidden.com

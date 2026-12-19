@@ -2,17 +2,17 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/GMOogway/shadowrocket-rules, https://github.com/LM-Firefly/Rules, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/GeQ1an/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/Loyalsoldier/clash-rules, https://github.com/gaoyifan/china-operator-ip, https://github.com/dler-io/Rules, https://github.com/zqzess/rule_for_quantumultX, https://github.com/misakaio/chnroutes2
-# UPDATED: 2026-12-18 18:34:20
+# UPDATED: 2026-12-19 18:03:36
 # DOMAIN: 148
-# DOMAIN-SUFFIX: 112606
+# DOMAIN-SUFFIX: 112610
 # DOMAIN-KEYWORD: 23
 # DOMAIN-REGEX: 3
-# IP-CIDR: 21757
+# IP-CIDR: 21746
 # IP-CIDR6: 79
 # IP-ASN: 1
 # PROCESS-NAME: 5
 # USER-AGENT: 67
-# TOTAL: 134689
+# TOTAL: 134682
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -37567,6 +37567,7 @@ DOMAIN-SUFFIX,geohey.com
 DOMAIN-SUFFIX,geoidc.com
 DOMAIN-SUFFIX,geolong.com
 DOMAIN-SUFFIX,geometryauto.com
+DOMAIN-SUFFIX,geometryworkshopgames.com
 DOMAIN-SUFFIX,geons.host
 DOMAIN-SUFFIX,geosheen.com
 DOMAIN-SUFFIX,geospatialsmart.com
@@ -76904,6 +76905,7 @@ DOMAIN-SUFFIX,radius-america.com
 DOMAIN-SUFFIX,radleybagssaleuk.org
 DOMAIN-SUFFIX,radnova.com
 DOMAIN-SUFFIX,rafflesmedicalchina.com
+DOMAIN-SUFFIX,ragbear.com
 DOMAIN-SUFFIX,ragdgs.com
 DOMAIN-SUFFIX,rahisystems-cn.com
 DOMAIN-SUFFIX,raidc.com
@@ -96399,6 +96401,7 @@ DOMAIN-SUFFIX,whmvc.net
 DOMAIN-SUFFIX,whmxrj.com
 DOMAIN-SUFFIX,whmylike.cc
 DOMAIN-SUFFIX,whmzkf.com
+DOMAIN-SUFFIX,whmzwltech.com
 DOMAIN-SUFFIX,whnewcando.com
 DOMAIN-SUFFIX,whnfc.com
 DOMAIN-SUFFIX,whnyd.com
@@ -111596,6 +111599,7 @@ DOMAIN-SUFFIX,zp365.com
 DOMAIN-SUFFIX,zp515.com
 DOMAIN-SUFFIX,zparking-tech.com
 DOMAIN-SUFFIX,zpascal.net
+DOMAIN-SUFFIX,zpath.vip
 DOMAIN-SUFFIX,zpb365.com
 DOMAIN-SUFFIX,zpc-cn.com
 DOMAIN-SUFFIX,zpcdi.com
@@ -114288,6 +114292,7 @@ IP-CIDR,103.198.240.0/23,no-resolve
 IP-CIDR,103.198.243.0/24,no-resolve
 IP-CIDR,103.198.244.0/22,no-resolve
 IP-CIDR,103.198.60.0/22,no-resolve
+IP-CIDR,103.198.60.0/23,no-resolve
 IP-CIDR,103.198.64.0/22,no-resolve
 IP-CIDR,103.198.72.0/22,no-resolve
 IP-CIDR,103.199.164.0/22,no-resolve
@@ -123840,6 +123845,7 @@ IP-CIDR,206.109.70.0/23,no-resolve
 IP-CIDR,206.109.75.0/24,no-resolve
 IP-CIDR,206.232.68.0/22,no-resolve
 IP-CIDR,206.232.72.0/22,no-resolve
+IP-CIDR,207.223.104.0/24,no-resolve
 IP-CIDR,207.254.180.0/24,no-resolve
 IP-CIDR,207.68.174.8/29,no-resolve
 IP-CIDR,207.89.21.0/24,no-resolve
@@ -125342,6 +125348,9 @@ IP-CIDR,223.122.5.0/24,no-resolve
 IP-CIDR,223.122.6.0/23,no-resolve
 IP-CIDR,223.123.128.0/17,no-resolve
 IP-CIDR,223.123.176.0/21,no-resolve
+IP-CIDR,223.123.176.0/22,no-resolve
+IP-CIDR,223.123.180.0/23,no-resolve
+IP-CIDR,223.123.182.0/24,no-resolve
 IP-CIDR,223.123.198.0/23,no-resolve
 IP-CIDR,223.123.206.0/23,no-resolve
 IP-CIDR,223.123.208.0/20,no-resolve
@@ -126577,6 +126586,7 @@ IP-CIDR,2400:76c0::/32,no-resolve
 IP-CIDR,2400:7740::/32,no-resolve
 IP-CIDR,2400:77c0::/32,no-resolve
 IP-CIDR,2400:79c0:1600::/48,no-resolve
+IP-CIDR,2400:79c0:1604::/47,no-resolve
 IP-CIDR,2400:79c0:1604::/48,no-resolve
 IP-CIDR,2400:79c0::/32,no-resolve
 IP-CIDR,2400:7ac0::/32,no-resolve
@@ -130452,52 +130462,35 @@ IP-CIDR,240a:a080::/25,no-resolve
 IP-CIDR,240a:a100::/24,no-resolve
 IP-CIDR,240a:a200::/23,no-resolve
 IP-CIDR,240a:a400::/22,no-resolve
-IP-CIDR,240a:a400::/26,no-resolve
-IP-CIDR,240a:a440::/30,no-resolve
-IP-CIDR,240a:a444::/31,no-resolve
-IP-CIDR,240a:a447::/32,no-resolve
-IP-CIDR,240a:a448::/29,no-resolve
-IP-CIDR,240a:a450::/28,no-resolve
-IP-CIDR,240a:a460::/28,no-resolve
-IP-CIDR,240a:a470::/29,no-resolve
-IP-CIDR,240a:a479::/32,no-resolve
-IP-CIDR,240a:a47a::/31,no-resolve
-IP-CIDR,240a:a47c::/30,no-resolve
-IP-CIDR,240a:a480::/25,no-resolve
-IP-CIDR,240a:a500::/25,no-resolve
-IP-CIDR,240a:a580::/27,no-resolve
-IP-CIDR,240a:a5a0::/29,no-resolve
-IP-CIDR,240a:a5a8::/31,no-resolve
-IP-CIDR,240a:a5ab::/32,no-resolve
-IP-CIDR,240a:a5ac::/30,no-resolve
-IP-CIDR,240a:a5b0::/28,no-resolve
-IP-CIDR,240a:a5c0::/30,no-resolve
-IP-CIDR,240a:a5c5::/32,no-resolve
-IP-CIDR,240a:a5c6::/31,no-resolve
-IP-CIDR,240a:a5c8::/29,no-resolve
-IP-CIDR,240a:a5d0::/28,no-resolve
-IP-CIDR,240a:a5e0::/27,no-resolve
+IP-CIDR,240a:a400::/24,no-resolve
+IP-CIDR,240a:a500::/26,no-resolve
+IP-CIDR,240a:a540::/27,no-resolve
+IP-CIDR,240a:a561::/32,no-resolve
+IP-CIDR,240a:a562::/31,no-resolve
+IP-CIDR,240a:a564::/30,no-resolve
+IP-CIDR,240a:a568::/29,no-resolve
+IP-CIDR,240a:a570::/28,no-resolve
+IP-CIDR,240a:a580::/25,no-resolve
 IP-CIDR,240a:a600::/25,no-resolve
-IP-CIDR,240a:a680::/28,no-resolve
-IP-CIDR,240a:a690::/30,no-resolve
-IP-CIDR,240a:a694::/31,no-resolve
-IP-CIDR,240a:a696::/32,no-resolve
-IP-CIDR,240a:a698::/29,no-resolve
-IP-CIDR,240a:a6a0::/27,no-resolve
+IP-CIDR,240a:a680::/27,no-resolve
+IP-CIDR,240a:a6a0::/32,no-resolve
+IP-CIDR,240a:a6a2::/31,no-resolve
+IP-CIDR,240a:a6a4::/30,no-resolve
+IP-CIDR,240a:a6a8::/29,no-resolve
+IP-CIDR,240a:a6b0::/28,no-resolve
 IP-CIDR,240a:a6c0::/26,no-resolve
-IP-CIDR,240a:a700::/30,no-resolve
-IP-CIDR,240a:a705::/32,no-resolve
-IP-CIDR,240a:a706::/31,no-resolve
-IP-CIDR,240a:a708::/29,no-resolve
-IP-CIDR,240a:a710::/28,no-resolve
-IP-CIDR,240a:a720::/27,no-resolve
-IP-CIDR,240a:a740::/27,no-resolve
-IP-CIDR,240a:a760::/29,no-resolve
-IP-CIDR,240a:a768::/30,no-resolve
-IP-CIDR,240a:a76c::/32,no-resolve
-IP-CIDR,240a:a76e::/31,no-resolve
-IP-CIDR,240a:a770::/28,no-resolve
-IP-CIDR,240a:a780::/25,no-resolve
+IP-CIDR,240a:a700::/25,no-resolve
+IP-CIDR,240a:a780::/28,no-resolve
+IP-CIDR,240a:a790::/29,no-resolve
+IP-CIDR,240a:a798::/30,no-resolve
+IP-CIDR,240a:a79d::/32,no-resolve
+IP-CIDR,240a:a79e::/31,no-resolve
+IP-CIDR,240a:a7a0::/28,no-resolve
+IP-CIDR,240a:a7b0::/30,no-resolve
+IP-CIDR,240a:a7b5::/32,no-resolve
+IP-CIDR,240a:a7b6::/31,no-resolve
+IP-CIDR,240a:a7b8::/29,no-resolve
+IP-CIDR,240a:a7c0::/26,no-resolve
 IP-CIDR,240a:a800::/31,no-resolve
 IP-CIDR,240a:a804::/31,no-resolve
 IP-CIDR,240a:a807::/32,no-resolve
@@ -130513,14 +130506,14 @@ IP-CIDR,240a:a840::/26,no-resolve
 IP-CIDR,240a:a880::/25,no-resolve
 IP-CIDR,240a:a900::/24,no-resolve
 IP-CIDR,240a:aa00::/23,no-resolve
-IP-CIDR,240a:aa00::/25,no-resolve
-IP-CIDR,240a:aa80::/26,no-resolve
-IP-CIDR,240a:aac0::/27,no-resolve
-IP-CIDR,240a:aae0::/30,no-resolve
-IP-CIDR,240a:aae4::/32,no-resolve
-IP-CIDR,240a:aae6::/31,no-resolve
-IP-CIDR,240a:aae8::/29,no-resolve
-IP-CIDR,240a:aaf0::/28,no-resolve
+IP-CIDR,240a:aa00::/26,no-resolve
+IP-CIDR,240a:aa40::/27,no-resolve
+IP-CIDR,240a:aa60::/29,no-resolve
+IP-CIDR,240a:aa68::/30,no-resolve
+IP-CIDR,240a:aa6c::/31,no-resolve
+IP-CIDR,240a:aa6f::/32,no-resolve
+IP-CIDR,240a:aa70::/28,no-resolve
+IP-CIDR,240a:aa80::/25,no-resolve
 IP-CIDR,240a:ab00::/24,no-resolve
 IP-CIDR,240a:ac00::/22,no-resolve
 IP-CIDR,240a:c000::/20,no-resolve
