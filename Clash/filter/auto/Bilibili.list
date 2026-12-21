@@ -2,12 +2,12 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/LM-Firefly/Rules, https://github.com/ACL4SSR/ACL4SSR
-# UPDATED: 2026-12-20 18:08:35
+# UPDATED: 2026-12-21 19:49:30
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 62
+# DOMAIN-SUFFIX: 66
 # IP-CIDR: 8
 # PROCESS-NAME: 6
-# TOTAL: 131
+# TOTAL: 135
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com
@@ -95,6 +95,7 @@ DOMAIN-SUFFIX,bilicdn2.com
 DOMAIN-SUFFIX,bilicdn3.com
 DOMAIN-SUFFIX,bilicdn4.com
 DOMAIN-SUFFIX,bilicdn5.com
+DOMAIN-SUFFIX,bilicomic.com
 DOMAIN-SUFFIX,bilicomics.com
 DOMAIN-SUFFIX,biligame.cn
 DOMAIN-SUFFIX,biligame.co
@@ -116,12 +117,15 @@ DOMAIN-SUFFIX,hdslb.com.w.kunlunhuf.com
 DOMAIN-SUFFIX,hdslb.com.w.kunlunpi.com
 DOMAIN-SUFFIX,hdslb.net
 DOMAIN-SUFFIX,hdslb.org
+DOMAIN-SUFFIX,huasheng.cn
 DOMAIN-SUFFIX,im9.com
+DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoercdn.com
 DOMAIN-SUFFIX,mcbbs.net
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,sharejoytech.com
 DOMAIN-SUFFIX,smtcdns.net
+DOMAIN-SUFFIX,updream.cn
 DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
 DOMAIN-SUFFIX,yo9.com

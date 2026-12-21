@@ -2,12 +2,12 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/LM-Firefly/Rules, https://github.com/ACL4SSR/ACL4SSR, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-20 18:08:35
+# UPDATED: 2026-12-21 19:49:30
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 373
+# DOMAIN-SUFFIX: 375
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 36
-# TOTAL: 428
+# TOTAL: 430
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,lv.queniujq.cn
@@ -118,6 +118,7 @@ DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
 DOMAIN-SUFFIX,motionpictureser.com
+DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,newsupermariobrosu.com
 DOMAIN-SUFFIX,nintendo-europe-sales.com
 DOMAIN-SUFFIX,nintendo-europe.com
@@ -183,6 +184,7 @@ DOMAIN-SUFFIX,pokedex3d.com
 DOMAIN-SUFFIX,pokemon-moon.com
 DOMAIN-SUFFIX,pokemon-sun.com
 DOMAIN-SUFFIX,pokemon-sunmoon.com
+DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,pokemon.com
 DOMAIN-SUFFIX,pokemonbank.com
 DOMAIN-SUFFIX,pokemonblackwhite.com

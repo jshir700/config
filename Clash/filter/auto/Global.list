@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/Loyalsoldier/clash-rules, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-20 18:08:35
+# UPDATED: 2026-12-21 19:49:30
 # DOMAIN: 344
-# DOMAIN-SUFFIX: 36100
+# DOMAIN-SUFFIX: 36130
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 143
 # IP-CIDR6: 5
 # PROCESS-NAME: 1
 # USER-AGENT: 9
-# TOTAL: 36645
+# TOTAL: 36675
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -3127,6 +3127,7 @@ DOMAIN-SUFFIX,arabysexy.mobi
 DOMAIN-SUFFIX,aranzadi.es
 DOMAIN-SUFFIX,arc.ac.uk
 DOMAIN-SUFFIX,arcadewank.com
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,arcgis.com
 DOMAIN-SUFFIX,arcgisonline.com
 DOMAIN-SUFFIX,archaeologydataservice.ac.uk
@@ -3990,6 +3991,7 @@ DOMAIN-SUFFIX,bandag.com
 DOMAIN-SUFFIX,bandcamp.com
 DOMAIN-SUFFIX,bandgirlz.com
 DOMAIN-SUFFIX,bandisoft.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,bandp.ac.uk
 DOMAIN-SUFFIX,bandpage.com
 DOMAIN-SUFFIX,bandpcoll.ac.uk
@@ -4227,7 +4229,9 @@ DOMAIN-SUFFIX,beaa.ac.uk
 DOMAIN-SUFFIX,beaconevents.com
 DOMAIN-SUFFIX,bearteach.com
 DOMAIN-SUFFIX,beascoremodel.com
+DOMAIN-SUFFIX,beastgames.com
 DOMAIN-SUFFIX,beastiegals.com
+DOMAIN-SUFFIX,beastphilanthropy.org
 DOMAIN-SUFFIX,beastysexlinks.com
 DOMAIN-SUFFIX,beastythumbs.com
 DOMAIN-SUFFIX,beatbd.com
@@ -8082,6 +8086,7 @@ DOMAIN-SUFFIX,comparitech.com
 DOMAIN-SUFFIX,compass-system.com
 DOMAIN-SUFFIX,compass-systems.com
 DOMAIN-SUFFIX,compass.is
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,competitionpolicy.ac.uk
 DOMAIN-SUFFIX,compileheart.com
 DOMAIN-SUFFIX,complex.ac.uk
@@ -10847,6 +10852,7 @@ DOMAIN-SUFFIX,emc.ac.uk
 DOMAIN-SUFFIX,emc.com
 DOMAIN-SUFFIX,emcs.org
 DOMAIN-SUFFIX,eme.ac.uk
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,emec.ac.uk
 DOMAIN-SUFFIX,emedlab.ac.uk
 DOMAIN-SUFFIX,emerald.com
@@ -12051,6 +12057,7 @@ DOMAIN-SUFFIX,feacbook.com
 DOMAIN-SUFFIX,feacbooke.com
 DOMAIN-SUFFIX,feacebook.com
 DOMAIN-SUFFIX,feanonlinear.com
+DOMAIN-SUFFIX,feastables.com
 DOMAIN-SUFFIX,featurecam.com
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,fecbbok.com
@@ -15300,6 +15307,7 @@ DOMAIN-SUFFIX,hexatronik.com
 DOMAIN-SUFFIX,hexdocs.pm
 DOMAIN-SUFFIX,hexieshe.com
 DOMAIN-SUFFIX,hexieshe.xyz
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hexxeh.net
 DOMAIN-SUFFIX,hey.boo
 DOMAIN-SUFFIX,heydoga.com
@@ -18664,6 +18672,7 @@ DOMAIN-SUFFIX,kktv.com.tw
 DOMAIN-SUFFIX,kktv.me
 DOMAIN-SUFFIX,kl.ac.uk
 DOMAIN-SUFFIX,klik.me
+DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,klip.me
 DOMAIN-SUFFIX,kmc-av.com
 DOMAIN-SUFFIX,kmc.ac.uk
@@ -19753,6 +19762,7 @@ DOMAIN-SUFFIX,luminate.ac.uk
 DOMAIN-SUFFIX,luminateeducation.ac.uk
 DOMAIN-SUFFIX,luminateeducationgroup.ac.uk
 DOMAIN-SUFFIX,luminategroup.ac.uk
+DOMAIN-SUFFIX,lunchly.com
 DOMAIN-SUFFIX,lunchwithpype.com
 DOMAIN-SUFFIX,luoli.info
 DOMAIN-SUFFIX,luotihg-tv.buzz
@@ -21705,6 +21715,9 @@ DOMAIN-SUFFIX,mradx.net
 DOMAIN-SUFFIX,mray.club
 DOMAIN-SUFFIX,mrbasic.com
 DOMAIN-SUFFIX,mrbdsm.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
 DOMAIN-SUFFIX,mrbonus.com
 DOMAIN-SUFFIX,mrc.ac.uk
 DOMAIN-SUFFIX,mrchewsasianbeaver.com
@@ -25206,6 +25219,8 @@ DOMAIN-SUFFIX,playpcesor.com
 DOMAIN-SUFFIX,playporngame.com
 DOMAIN-SUFFIX,playporngames.com
 DOMAIN-SUFFIX,playpornogames.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,plays.com.tw
 DOMAIN-SUFFIX,playsexgames.xxx
 DOMAIN-SUFFIX,playsexygame.com
@@ -26587,6 +26602,7 @@ DOMAIN-SUFFIX,rcuk.ac.uk
 DOMAIN-SUFFIX,rcukssc.ac.uk
 DOMAIN-SUFFIX,rcvs.ac.uk
 DOMAIN-SUFFIX,rd.com
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,rdb.ru
 DOMAIN-SUFFIX,rdf.ac.uk
 DOMAIN-SUFFIX,rdg.ac.uk
@@ -26928,6 +26944,7 @@ DOMAIN-SUFFIX,rfhsm.ac.uk
 DOMAIN-SUFFIX,rfi.ac.uk
 DOMAIN-SUFFIX,rfi.fr
 DOMAIN-SUFFIX,rfi.my
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgo.ac.uk
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,rgu.ac.uk
@@ -26968,19 +26985,25 @@ DOMAIN-SUFFIX,rimg.com.tw
 DOMAIN-SUFFIX,rin.ac.uk
 DOMAIN-SUFFIX,rinvdh7.xyz
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riot-store.co.kr
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot.im
 DOMAIN-SUFFIX,riot.net
+DOMAIN-SUFFIX,riotcdn.com
 DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotgames.info
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,riotgames.tv
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,ripon-cuddesdon.ac.uk
 DOMAIN-SUFFIX,ripple.com
 DOMAIN-SUFFIX,riscl.ac.uk
@@ -29038,6 +29061,7 @@ DOMAIN-SUFFIX,sonatype.org
 DOMAIN-SUFFIX,sonematic.net
 DOMAIN-SUFFIX,sonemic.com
 DOMAIN-SUFFIX,songjianjun.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonicbbs.cc
 DOMAIN-SUFFIX,sonidodelaesperanza.org
 DOMAIN-SUFFIX,sonorousporn.com
@@ -30491,6 +30515,7 @@ DOMAIN-SUFFIX,teachingshakespeare.ac.uk
 DOMAIN-SUFFIX,teachmyass.com
 DOMAIN-SUFFIX,teachparentstech.org
 DOMAIN-SUFFIX,teamamericany.com
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,teamskeet.com
 DOMAIN-SUFFIX,teamspeak-services.com
@@ -30607,6 +30632,7 @@ DOMAIN-SUFFIX,telfordcollege.ac.uk
 DOMAIN-SUFFIX,tellapart.com
 DOMAIN-SUFFIX,tellme.pw
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,tellusgb.ac.uk
 DOMAIN-SUFFIX,telri.ac.uk
 DOMAIN-SUFFIX,temenos.ac.uk
@@ -30847,6 +30873,7 @@ DOMAIN-SUFFIX,thelegendarystarfy.com
 DOMAIN-SUFFIX,theletterspage.ac.uk
 DOMAIN-SUFFIX,thelittleslush.com
 DOMAIN-SUFFIX,thelondonknowledgelab.ac.uk
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,theman.in
 DOMAIN-SUFFIX,themanchestercollege.ac.uk
 DOMAIN-SUFFIX,themarvelexperiencetour.com
@@ -30856,6 +30883,7 @@ DOMAIN-SUFFIX,themercury.com.au
 DOMAIN-SUFFIX,themessengeradelaide.com.au
 DOMAIN-SUFFIX,themilfmovies.com
 DOMAIN-SUFFIX,themis.ac.uk
+DOMAIN-SUFFIX,themostdangerousgames.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,thenationalpulse.com
 DOMAIN-SUFFIX,thenewgirlspooping.com
@@ -32688,6 +32716,7 @@ DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
 DOMAIN-SUFFIX,valeursactuelles.com
 DOMAIN-SUFFIX,valor.com.br
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valoreconomico.com.br
 DOMAIN-SUFFIX,valorinveste.com
 DOMAIN-SUFFIX,valorinveste.com.br
@@ -34371,6 +34400,7 @@ DOMAIN-SUFFIX,wildeberies.ru
 DOMAIN-SUFFIX,wildeberris.ru
 DOMAIN-SUFFIX,wildfanny.com
 DOMAIN-SUFFIX,wildfreevideos.com
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,wildxxxhardcore.com
 DOMAIN-SUFFIX,wiley.com
 DOMAIN-SUFFIX,wiliberes.ru
