@@ -2,14 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/LM-Firefly/Rules
-# UPDATED: 2026-12-22 19:37:36
-# DOMAIN-SUFFIX: 285
-# TOTAL: 285
+# UPDATED: 2026-12-23 19:29:03
+# DOMAIN-SUFFIX: 289
+# TOTAL: 289
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,911dns.cn
 DOMAIN-SUFFIX,911dns.com.cn
+DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,aicdn.work
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
@@ -219,11 +220,14 @@ DOMAIN-SUFFIX,sanguows.com
 DOMAIN-SUFFIX,searchcraft.cn
 DOMAIN-SUFFIX,sg.work
 DOMAIN-SUFFIX,shifen.com
+DOMAIN-SUFFIX,showstart.com
 DOMAIN-SUFFIX,siteapp-static.com
 DOMAIN-SUFFIX,smartapps.cn
 DOMAIN-SUFFIX,submusic.cn
 DOMAIN-SUFFIX,swan366.com
 DOMAIN-SUFFIX,taihe.com
+DOMAIN-SUFFIX,taihemusic.cn
+DOMAIN-SUFFIX,th-music.com
 DOMAIN-SUFFIX,tieba.com
 DOMAIN-SUFFIX,tiebaimg.com
 DOMAIN-SUFFIX,tradaquan.com
