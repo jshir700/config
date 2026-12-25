@@ -2,9 +2,9 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/missuo/ASN-China
-# UPDATED: 2026-12-24 19:30:00
-# IP-ASN: 5273
-# TOTAL: 5273
+# UPDATED: 2026-12-25 19:32:56
+# IP-ASN: 5275
+# TOTAL: 5275
 IP-ASN,24429,no-resolve
 IP-ASN,132203,no-resolve
 IP-ASN,45102,no-resolve
@@ -56,9 +56,9 @@ IP-ASN,209294,no-resolve
 IP-ASN,59045,no-resolve
 IP-ASN,59019,no-resolve
 IP-ASN,24151,no-resolve
-IP-ASN,218985,no-resolve
 IP-ASN,10212,no-resolve
 IP-ASN,24138,no-resolve
+IP-ASN,218985,no-resolve
 IP-ASN,136958,no-resolve
 IP-ASN,38283,no-resolve
 IP-ASN,24489,no-resolve
@@ -71,7 +71,6 @@ IP-ASN,212532,no-resolve
 IP-ASN,154648,no-resolve
 IP-ASN,139138,no-resolve
 IP-ASN,137735,no-resolve
-IP-ASN,133478,no-resolve
 IP-ASN,9814,no-resolve
 IP-ASN,9809,no-resolve
 IP-ASN,63648,no-resolve
@@ -126,6 +125,7 @@ IP-ASN,140726,no-resolve
 IP-ASN,139721,no-resolve
 IP-ASN,137746,no-resolve
 IP-ASN,136180,no-resolve
+IP-ASN,133478,no-resolve
 IP-ASN,131574,no-resolve
 IP-ASN,63701,no-resolve
 IP-ASN,63641,no-resolve
@@ -196,7 +196,6 @@ IP-ASN,63617,no-resolve
 IP-ASN,63581,no-resolve
 IP-ASN,63570,no-resolve
 IP-ASN,63548,no-resolve
-IP-ASN,59077,no-resolve
 IP-ASN,59073,no-resolve
 IP-ASN,59068,no-resolve
 IP-ASN,59029,no-resolve
@@ -251,7 +250,6 @@ IP-ASN,151302,no-resolve
 IP-ASN,150166,no-resolve
 IP-ASN,149511,no-resolve
 IP-ASN,148981,no-resolve
-IP-ASN,146842,no-resolve
 IP-ASN,146817,no-resolve
 IP-ASN,146814,no-resolve
 IP-ASN,146812,no-resolve
@@ -302,6 +300,7 @@ IP-ASN,63695,no-resolve
 IP-ASN,63603,no-resolve
 IP-ASN,63593,no-resolve
 IP-ASN,63580,no-resolve
+IP-ASN,59077,no-resolve
 IP-ASN,59049,no-resolve
 IP-ASN,59048,no-resolve
 IP-ASN,59043,no-resolve
@@ -361,11 +360,11 @@ IP-ASN,153376,no-resolve
 IP-ASN,152920,no-resolve
 IP-ASN,152186,no-resolve
 IP-ASN,151823,no-resolve
-IP-ASN,151490,no-resolve
 IP-ASN,151331,no-resolve
 IP-ASN,151263,no-resolve
 IP-ASN,151247,no-resolve
 IP-ASN,151245,no-resolve
+IP-ASN,151232,no-resolve
 IP-ASN,151231,no-resolve
 IP-ASN,151058,no-resolve
 IP-ASN,150173,no-resolve
@@ -377,6 +376,7 @@ IP-ASN,149178,no-resolve
 IP-ASN,148969,no-resolve
 IP-ASN,147038,no-resolve
 IP-ASN,146966,no-resolve
+IP-ASN,146842,no-resolve
 IP-ASN,146841,no-resolve
 IP-ASN,146835,no-resolve
 IP-ASN,146822,no-resolve
@@ -606,6 +606,7 @@ IP-ASN,152711,no-resolve
 IP-ASN,152120,no-resolve
 IP-ASN,151951,no-resolve
 IP-ASN,151673,no-resolve
+IP-ASN,151490,no-resolve
 IP-ASN,151464,no-resolve
 IP-ASN,151311,no-resolve
 IP-ASN,151296,no-resolve
@@ -616,7 +617,6 @@ IP-ASN,151264,no-resolve
 IP-ASN,151257,no-resolve
 IP-ASN,151253,no-resolve
 IP-ASN,151243,no-resolve
-IP-ASN,151232,no-resolve
 IP-ASN,151229,no-resolve
 IP-ASN,151185,no-resolve
 IP-ASN,150374,no-resolve
@@ -774,6 +774,8 @@ IP-ASN,217954,no-resolve
 IP-ASN,217946,no-resolve
 IP-ASN,217907,no-resolve
 IP-ASN,217849,no-resolve
+IP-ASN,217748,no-resolve
+IP-ASN,217728,no-resolve
 IP-ASN,216299,no-resolve
 IP-ASN,216173,no-resolve
 IP-ASN,216100,no-resolve
