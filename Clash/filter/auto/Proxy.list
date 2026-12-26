@@ -2,14 +2,14 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/GMOogway/shadowrocket-rules
-# UPDATED: 2026-12-25 19:31:33
+# UPDATED: 2026-12-26 18:58:43
 # DOMAIN: 289
-# DOMAIN-SUFFIX: 26706
+# DOMAIN-SUFFIX: 26707
 # DOMAIN-KEYWORD: 14
 # DOMAIN-REGEX: 151
 # IP-CIDR: 15
 # USER-AGENT: 1
-# TOTAL: 27176
+# TOTAL: 27177
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -25382,6 +25382,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com

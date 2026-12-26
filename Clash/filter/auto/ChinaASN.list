@@ -2,7 +2,7 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/missuo/ASN-China
-# UPDATED: 2026-12-25 19:32:56
+# UPDATED: 2026-12-26 18:59:44
 # IP-ASN: 5275
 # TOTAL: 5275
 IP-ASN,24429,no-resolve
@@ -31,14 +31,14 @@ IP-ASN,202782,no-resolve
 IP-ASN,7497,no-resolve
 IP-ASN,146788,no-resolve
 IP-ASN,135426,no-resolve
-IP-ASN,4842,no-resolve
 IP-ASN,137753,no-resolve
 IP-ASN,134578,no-resolve
+IP-ASN,4842,no-resolve
 IP-ASN,58879,no-resolve
 IP-ASN,9929,no-resolve
+IP-ASN,44421,no-resolve
 IP-ASN,37963,no-resolve
 IP-ASN,45090,no-resolve
-IP-ASN,44421,no-resolve
 IP-ASN,213605,no-resolve
 IP-ASN,140633,no-resolve
 IP-ASN,137995,no-resolve
@@ -83,6 +83,7 @@ IP-ASN,24444,no-resolve
 IP-ASN,23848,no-resolve
 IP-ASN,17623,no-resolve
 IP-ASN,17428,no-resolve
+IP-ASN,133478,no-resolve
 IP-ASN,59078,no-resolve
 IP-ASN,58536,no-resolve
 IP-ASN,56012,no-resolve
@@ -109,6 +110,7 @@ IP-ASN,131486,no-resolve
 IP-ASN,9812,no-resolve
 IP-ASN,9394,no-resolve
 IP-ASN,9308,no-resolve
+IP-ASN,63641,no-resolve
 IP-ASN,63631,no-resolve
 IP-ASN,59074,no-resolve
 IP-ASN,58850,no-resolve
@@ -125,10 +127,8 @@ IP-ASN,140726,no-resolve
 IP-ASN,139721,no-resolve
 IP-ASN,137746,no-resolve
 IP-ASN,136180,no-resolve
-IP-ASN,133478,no-resolve
 IP-ASN,131574,no-resolve
 IP-ASN,63701,no-resolve
-IP-ASN,63641,no-resolve
 IP-ASN,63629,no-resolve
 IP-ASN,63561,no-resolve
 IP-ASN,59083,no-resolve

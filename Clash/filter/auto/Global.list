@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/Loyalsoldier/clash-rules, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-25 19:31:32
+# UPDATED: 2026-12-26 18:58:43
 # DOMAIN: 344
-# DOMAIN-SUFFIX: 36136
+# DOMAIN-SUFFIX: 36137
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 143
 # IP-CIDR6: 5
 # PROCESS-NAME: 1
 # USER-AGENT: 9
-# TOTAL: 36681
+# TOTAL: 36682
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
 DOMAIN,1password.drift.click
@@ -34110,6 +34110,7 @@ DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
 DOMAIN-SUFFIX,welfareconditionality.ac.uk
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,well.ac.uk
 DOMAIN-SUFFIX,wellbeing.ac.uk
 DOMAIN-SUFFIX,wellberes.ru
