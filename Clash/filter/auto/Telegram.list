@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/LM-Firefly/Rules, https://github.com/Loyalsoldier/clash-rules, https://core.telegram.org, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-28 21:07:23
+# UPDATED: 2026-12-29 20:33:38
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 27
 # DOMAIN-KEYWORD: 2
-# IP-CIDR: 32
+# IP-CIDR: 43
 # IP-CIDR6: 8
 # IP-ASN: 10
 # PROCESS-NAME: 6
-# TOTAL: 87
+# TOTAL: 98
 DOMAIN,api.imem.app
 DOMAIN,api.swiftgram.app
 DOMAIN-KEYWORD,nicegram
@@ -52,6 +52,18 @@ IP-ASN,62014
 IP-ASN,62014,no-resolve
 IP-ASN,62041
 IP-ASN,62041,no-resolve
+IP-CIDR,"149.154.160.0/20",no-resolve
+IP-CIDR,"185.76.151.0/24",no-resolve
+IP-CIDR,"2001:67c:4e8::/48",no-resolve
+IP-CIDR,"2001:b28:f23c::/47",no-resolve
+IP-CIDR,"2001:b28:f23f::/48",no-resolve
+IP-CIDR,"2a0a:f280::/32",no-resolve
+IP-CIDR,"91.105.192.0/23",no-resolve
+IP-CIDR,"91.108.16.0/21",no-resolve
+IP-CIDR,"91.108.4.0/22",no-resolve
+IP-CIDR,"91.108.56.0/22",no-resolve
+IP-CIDR,"91.108.8.0/21",no-resolve
+IP-CIDR,"95.161.64.0/20",no-resolve
 IP-CIDR,109.239.140.0/24,no-resolve
 IP-CIDR,139.59.210.98/32,no-resolve
 IP-CIDR,149.154.160.0/20,no-resolve
@@ -63,7 +75,6 @@ IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,194.221.250.50/32,no-resolve
 IP-CIDR,196.55.216.167/32,no-resolve
 IP-CIDR,2001:67c:4e8::/48,no-resolve
-IP-CIDR,2001:b28:f23c::/47,no-resolve
 IP-CIDR,2001:b28:f23c::/48,no-resolve
 IP-CIDR,2001:b28:f23d::/48,no-resolve
 IP-CIDR,2001:b28:f23f::/48,no-resolve
