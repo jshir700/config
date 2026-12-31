@@ -2,15 +2,15 @@
 # AUTHOR: jshir700
 # REPO: https://github.com/jshir700/config
 # REFERENCE: https://github.com/blackmatrix7/ios_rule_script, https://github.com/sve1r/Rules-For-Quantumult-X, https://github.com/ACL4SSR/ACL4SSR, https://github.com/Hackl0us/SS-Rule-Snippet, https://github.com/Loyalsoldier/surge-rules, https://github.com/GeQ1an/Rules, https://github.com/Loyalsoldier/clash-rules, https://github.com/dler-io/Rules
-# UPDATED: 2026-12-30 19:53:13
-# DOMAIN: 27369
+# UPDATED: 2026-12-31 20:20:01
+# DOMAIN: 27375
 # DOMAIN-SUFFIX: 35651
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 143
 # IP-CIDR6: 5
 # PROCESS-NAME: 1
 # USER-AGENT: 9
-# TOTAL: 63221
+# TOTAL: 63227
 DOMAIN,"+.000webhost.com"
 DOMAIN,"+.01.org"
 DOMAIN,"+.02weqj32.com"
@@ -951,6 +951,7 @@ DOMAIN,"+.ads.yandex"
 DOMAIN,"+.ads.yandex.ru"
 DOMAIN,"+.ads.youtube.com"
 DOMAIN,"+.adsadvisor.io"
+DOMAIN,"+.adsbygoogle.com"
 DOMAIN,"+.adsense.com"
 DOMAIN,"+.adsensecustomsearchads.com"
 DOMAIN,"+.adsenseformobileapps.com"
@@ -4025,6 +4026,7 @@ DOMAIN,"+.blurams.app"
 DOMAIN,"+.blurams.com"
 DOMAIN,"+.blylq.buzz"
 DOMAIN,"+.blz-contentstack.com"
+DOMAIN,"+.blzstatic.com"
 DOMAIN,"+.bm-bank.ru"
 DOMAIN,"+.bmdru.com"
 DOMAIN,"+.bmi.ir"
@@ -17361,6 +17363,7 @@ DOMAIN,"+.nudekenya.com"
 DOMAIN,"+.nudelive.com"
 DOMAIN,"+.nudematurewomenpics.com"
 DOMAIN,"+.nudemilfporn.com"
+DOMAIN,"+.nudeov.com"
 DOMAIN,"+.nudes7.com"
 DOMAIN,"+.nudespree.com"
 DOMAIN,"+.nudeteen.org"
@@ -19301,6 +19304,7 @@ DOMAIN,"+.prostoporno.net"
 DOMAIN,"+.prostores.com"
 DOMAIN,"+.prostudiobeatscybersale.com"
 DOMAIN,"+.prothots.com"
+DOMAIN,"+.protobuf.dev"
 DOMAIN,"+.proton.me"
 DOMAIN,"+.protondb.com"
 DOMAIN,"+.protonmail.ch"
@@ -20511,6 +20515,7 @@ DOMAIN,"+.screenwisetrends.com"
 DOMAIN,"+.screenwisetrendspanel.com"
 DOMAIN,"+.screw-my-wife.com"
 DOMAIN,"+.scribd.com"
+DOMAIN,"+.scriptcat.org"
 DOMAIN,"+.scripts-for-ucoz.ru"
 DOMAIN,"+.scriptspot.com"
 DOMAIN,"+.scrolller.com"
@@ -25311,6 +25316,7 @@ DOMAIN,"+.wordpress.org"
 DOMAIN,"+.wordpress.tv"
 DOMAIN,"+.work2icu.org"
 DOMAIN,"+.workatruna.com"
+DOMAIN,"+.workbuddy.ai"
 DOMAIN,"+.workerempowerment.org"
 DOMAIN,"+.workers.dev"
 DOMAIN,"+.workplace.com"
